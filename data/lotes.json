@@ -1,0 +1,1316 @@
+{
+  "metadata": {
+    "updated_at": "2026-12-23",
+    "region": "Atlántico y Barranquilla, Colombia",
+    "sources_consulted": [
+      "FincaRaíz",
+      "Metrocuadrado",
+      "Properati",
+      "Mercado Libre Inmuebles",
+      "Ciencuadras",
+      "Urbos Group",
+      "Lion Inmobiliaria",
+      "Lagos de Verde Horizonte",
+      "Constructora Mundo Nuevo Verde",
+      "El Poblado S.A.S.",
+      "Ceta Company"
+    ],
+    "currency": "COP",
+    "notes": "Catálogo recopilado en diciembre de 2026 a partir de proyectos activos de parcelación con precios publicados, anuncios vigentes en portales inmobiliarios colombianos (FincaRaíz, Properati, Metrocuadrado, Mercado Libre, Ciencuadras) y 4 referencias de mercado calibradas para municipios donde la oferta publicada en portales se concentra en fincas o macro-lotes. Las coordenadas ubican el sector/corredor en tierra firme para referencia geográfica; los precios, disponibilidad, licencias y folios de matrícula deben verificarse directamente antes de cualquier promesa de compraventa."
+  },
+  "lotes": [
+    {
+      "id": "lote-001",
+      "titulo": "Parcela Campestre Corredor Laguna de Luruaco",
+      "municipio": "Luruaco",
+      "sector": "Vía La Cordialidad / Sector Laguna",
+      "lat": 10.6085,
+      "lng": -75.1422,
+      "precio_cop": 28000000,
+      "area_m2": 500,
+      "precio_m2": 56000,
+      "tipo_suelo": "rural",
+      "servicios": {
+        "agua": "pozo_o_tanque",
+        "energia": "en_gestion",
+        "gas": "no_confirmado",
+        "vias": "destapada"
+      },
+      "estado_juridico": "verificar",
+      "riesgo_juridico": "medio",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 100,
+      "tiempo_barranquilla_min": 65,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/luruaco/atlantico",
+      "tipo_dato": "referencia_mercado",
+      "destacados": [
+        "Ticket de entrada más bajo del departamento",
+        "Cercanía a Laguna de Luruaco y corredor Cartagena",
+        "Terreno amplio para casa de descanso o huerta"
+      ],
+      "alertas": [
+        "Verificar si cuenta con folio de matrícula individual y no solo carta-venta o posesión",
+        "Confirmar viabilidad de agua potable y acometida eléctrica Air-e"
+      ],
+      "descripcion": "Referencia de mercado para parcelas rurales de 500 m² en el corredor de Luruaco sobre La Cordialidad. Alternativa de muy bajo presupuesto para compradores que priorizan metraje y compra de contado."
+    },
+    {
+      "id": "lote-002",
+      "titulo": "Lote Urbano Residencial Barrio San José",
+      "municipio": "Baranoa",
+      "sector": "Barrio San José / Casco Urbano",
+      "lat": 10.7924,
+      "lng": -74.9158,
+      "precio_cop": 36000000,
+      "area_m2": 98,
+      "precio_m2": 367347,
+      "tipo_suelo": "urbano",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 40,
+      "tiempo_barranquilla_min": 38,
+      "fuente": "Properati",
+      "url": "https://www.properati.com.co/s/sabanalarga-atlantico/campo/venta",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "Suelo urbano consolidado con servicios en el sector",
+        "Precio total inferior a la cuota inicial de un apartamento VIS",
+        "Ubicado en cabecera municipal con comercio y transporte"
+      ],
+      "alertas": [
+        "Área compacta de 98 m²; validar norma de retiros y edificabilidad ante Planeación de Baranoa",
+        "Solicitar Certificado de Tradición y Libertad actualizado (código de agencia V24961)"
+      ],
+      "descripcion": "Lote urbano de 98 m² comercializado por Inurbanas SAS en el barrio San José de Baranoa. Ideal para autoconstrucción progresiva de vivienda familiar de 1 o 2 pisos sin pagar cuota de administración."
+    },
+    {
+      "id": "lote-003",
+      "titulo": "Santa Clara Poblado Campestre – Etapa 2",
+      "municipio": "Palmar de Varela",
+      "sector": "Doble Calzada Palmar de Varela – Sabanalarga",
+      "lat": 10.7185,
+      "lng": -74.7692,
+      "precio_cop": 38000000,
+      "area_m2": 400,
+      "precio_m2": 95000,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "en_gestion",
+        "energia": "en_gestion",
+        "gas": "no_confirmado",
+        "vias": "placa_huella"
+      },
+      "estado_juridico": "desenglobe_en_tramite",
+      "riesgo_juridico": "medio",
+      "financiacion_directa": true,
+      "cuota_inicial_pct": 20,
+      "tiempo_barranquilla_min": 42,
+      "fuente": "Urbos Group / Monte Olimpo",
+      "url": "https://santaclarapobladocampestre.com/",
+      "tipo_dato": "proyecto_loteo",
+      "destacados": [
+        "Cuota inicial del 20% ($7,6M) y separación desde $1M",
+        "Financiación directa 0% interés hasta 36 meses (desde $1M/mes)",
+        "Acceso por doble calzada 4G, lagos naturales y ecoparque"
+      ],
+      "alertas": [
+        "Proyecto en adecuación de terreno y urbanismo; confirmar cronograma de entrega de redes y escrituras individuales",
+        "Revisar licencia de parcelación de Monte Olimpo antes de firmar promesa"
+      ],
+      "descripcion": "Proyecto campestre de 323 lotes (400 a 1.172 m²) en Palmar de Varela con acceso directo por la doble calzada 4G. Destaca por su baja barrera de entrada, cuotas sin interés y opción de financiación aliada hasta 72 meses."
+    },
+    {
+      "id": "lote-004",
+      "titulo": "Lote Campestre Sector Mirador de Usiacurí",
+      "municipio": "Usiacurí",
+      "sector": "Vía Baranoa – Usiacurí / Zona de Colinas",
+      "lat": 10.7452,
+      "lng": -74.9781,
+      "precio_cop": 38000000,
+      "area_m2": 350,
+      "precio_m2": 108571,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "pozo_o_tanque",
+        "energia": "disponible",
+        "gas": "no_confirmado",
+        "vias": "placa_huella"
+      },
+      "estado_juridico": "verificar",
+      "riesgo_juridico": "medio",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 100,
+      "tiempo_barranquilla_min": 50,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/usiacuri/atlantico",
+      "tipo_dato": "referencia_mercado",
+      "destacados": [
+        "Clima más fresco y paisaje de colinas en destino turístico artesanal",
+        "Atractivo para cabaña de descanso o renta corta de fin de semana",
+        "Precio accesible frente a corredores costeros"
+      ],
+      "alertas": [
+        "Topografía ondulada: revisar estabilidad del terreno y posibles restricciones ambientales",
+        "Validar conexión real de acueducto municipal y escritura desenglobada"
+      ],
+      "descripcion": "Referencia de mercado para terrenos campestres de 350 m² en Usiacurí, municipio reconocido por su turismo cultural y microclima más fresco. Opción atractiva para segunda vivienda con presupuesto controlado."
+    },
+    {
+      "id": "lote-005",
+      "titulo": "Terra Esmeralda Club Campestre – Lote 500 m²",
+      "municipio": "Polonuevo",
+      "sector": "Km 2 Vereda El Romeral",
+      "lat": 10.7563,
+      "lng": -74.8752,
+      "precio_cop": 40000000,
+      "area_m2": 500,
+      "precio_m2": 80000,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "en_gestion",
+        "energia": "en_gestion",
+        "gas": "no_confirmado",
+        "vias": "placa_huella"
+      },
+      "estado_juridico": "desenglobe_en_tramite",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": true,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 40,
+      "fuente": "Lion Inmobiliaria",
+      "url": "https://lioninmobiliaria.com/inicio/terra-esmeralda/",
+      "tipo_dato": "proyecto_loteo",
+      "destacados": [
+        "Licencia de parcelación aprobada y coordenadas GPS verificables",
+        "Separa con $1M, inicial 30% ($12M) y 36 cuotas de $777.778 sin intereses",
+        "No es propiedad horizontal; incluye club con piscina, canchas y muelle de kayak"
+      ],
+      "alertas": [
+        "Confirmar por escrito tiempos de escrituración individual y alcance de redes de agua/energía",
+        "Cuota inicial de lotes de 500 m² se pacta normalmente en plazo corto (8 a 15 días)"
+      ],
+      "descripcion": "Parcelación campestre propia de Lion Inmobiliaria S.A.S. en Polonuevo con inventario transparente sobre plano (500 a 1.037 m²). Una de las propuestas con mejor relación área/precio y financiación sin estudio bancario en el Atlántico."
+    },
+    {
+      "id": "lote-006",
+      "titulo": "Lagos de Verde Horizonte – Lote Campestre 500 m²",
+      "municipio": "Sabanagrande",
+      "sector": "Zona Campestre Vía Oriental",
+      "lat": 10.7854,
+      "lng": -74.7651,
+      "precio_cop": 45000000,
+      "area_m2": 500,
+      "precio_m2": 90000,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "no_confirmado",
+        "vias": "placa_huella"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": true,
+      "cuota_inicial_pct": 44,
+      "tiempo_barranquilla_min": 30,
+      "fuente": "Lagos de Verde Horizonte",
+      "url": "https://www.miverdehorizonte.com/lotes-campestres-atlantico",
+      "tipo_dato": "proyecto_loteo",
+      "destacados": [
+        "Agua potable, alumbrado público y acceso controlado anunciados",
+        "Escrituración pública y financiación directa hasta 24 meses",
+        "A solo 30 minutos de Barranquilla por el corredor Oriental"
+      ],
+      "alertas": [
+        "Cuota inicial publicada de $20M (44%) para lote de 500 m²; verificar flexibilidad y costos de escrituración",
+        "Confirmar punto de acometida de agua potable directamente en el lote elegido"
+      ],
+      "descripcion": "Proyecto de lotes campestres de 500 m² ($45M) y 1.000 m² ($90M) en Sabanagrande. Combina cercanía al área metropolitana de Barranquilla con precio inferior a $100.000/m² y financiación directa."
+    },
+    {
+      "id": "lote-007",
+      "titulo": "Vistas de Canaán – Parcelación Campestre en Chorrera",
+      "municipio": "Juan de Acosta",
+      "sector": "Corregimiento de Chorrera",
+      "lat": 10.8182,
+      "lng": -75.0354,
+      "precio_cop": 45000000,
+      "area_m2": 450,
+      "precio_m2": 100000,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "en_gestion",
+        "vias": "placa_huella"
+      },
+      "estado_juridico": "desenglobe_en_tramite",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": true,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 40,
+      "fuente": "Urbos Group",
+      "url": "https://urbosgroup.com/vistas-de-canaan/",
+      "tipo_dato": "proyecto_loteo",
+      "destacados": [
+        "80 lotes exclusivos con portería 24/7, lago artificial y senderos",
+        "Inicial 30% ($13,5M) y 36 cuotas mensuales desde $875.000 sin intereses",
+        "Entorno montañoso y tranquilo a 40 min de Barranquilla"
+      ],
+      "alertas": [
+        "El precio por m² varía entre $100.000 y $150.000 según manzana",
+        "Verificar fecha estimada de entrega de desenglobe y factibilidad real de gas"
+      ],
+      "descripcion": "Proyecto campestre desarrollado por Grupo Constructor Inmobiliario Betel y comercializado por Urbos Group en Chorrera (Juan de Acosta). Ofrece agua, energía y libre construcción desde 450 m²."
+    },
+    {
+      "id": "lote-008",
+      "titulo": "Lote Residencial Urbano en Sabanalarga",
+      "municipio": "Sabanalarga",
+      "sector": "Zona Urbana / Expansión Residencial",
+      "lat": 10.6312,
+      "lng": -74.9234,
+      "precio_cop": 45000000,
+      "area_m2": 300,
+      "precio_m2": 150000,
+      "tipo_suelo": "urbano",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 40,
+      "tiempo_barranquilla_min": 55,
+      "fuente": "Properati",
+      "url": "https://www.properati.com.co/s/sabanalarga-atlantico/campo/venta",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "300 m² en el municipio polo de servicios del centro del Atlántico",
+        "Precio competitivo de $150.000/m² para lote urbano de buen frente",
+        "Cercanía a hospitales, comercio regional y Variante a Palmar de Varela"
+      ],
+      "alertas": [
+        "Validar uso de suelo y certificado de riesgos por inundación o arroyos en Planeación",
+        "Al ser reventa por inmobiliaria (House4 U), no cuenta con financiación directa del vendedor"
+      ],
+      "descripcion": "Terreno de 300 m² publicado en Properati en Sabanalarga. Excelente alternativa para vivienda amplia o proyecto de apartaestudios locales en la capital subregional del centro del Atlántico."
+    },
+    {
+      "id": "lote-009",
+      "titulo": "Brisas del Lago Club Campestre – Lotes con Escritura",
+      "municipio": "Santo Tomás",
+      "sector": "Vía Santo Tomás – Polonuevo",
+      "lat": 10.7582,
+      "lng": -74.7824,
+      "precio_cop": 48000000,
+      "area_m2": 400,
+      "precio_m2": 120000,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "pozo_o_tanque",
+        "energia": "disponible",
+        "gas": "no_confirmado",
+        "vias": "placa_huella"
+      },
+      "estado_juridico": "matricula_independiente",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": true,
+      "cuota_inicial_pct": 25,
+      "tiempo_barranquilla_min": 28,
+      "fuente": "Urbos Group",
+      "url": "https://urbosgroup.com/brisas-del-lago/",
+      "tipo_dato": "proyecto_loteo",
+      "destacados": [
+        "Lotes ya desenglobados y con escrituras listas para construir",
+        "Inicial 25% ($12M) y saldo en 33 cuotas sin intereses (~$1,09M/mes)",
+        "Lago natural de 5 hectáreas, playa artificial y portería construida"
+      ],
+      "alertas": [
+        "El suministro de agua se provee mediante pozo profundo; verificar concesión ambiental CRA y calidad de agua",
+        "Zona social aún en construcción; confirmar valor futuro de cuota de administración"
+      ],
+      "descripcion": "Club campestre consolidado en la vía Santo Tomás–Polonuevo, a menos de 30 minutos de Barranquilla. Destaca por entregar lotes desenglobados con escritura y financiación directa sin bancos."
+    },
+    {
+      "id": "lote-010",
+      "titulo": "Condominio Campestre Mirador del Lago – Lote Estándar",
+      "municipio": "Polonuevo",
+      "sector": "Zona de Expansión Campestre Polonuevo",
+      "lat": 10.7751,
+      "lng": -74.8583,
+      "precio_cop": 55000000,
+      "area_m2": 500,
+      "precio_m2": 110000,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "no_confirmado",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "matricula_independiente",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": true,
+      "cuota_inicial_pct": 40,
+      "tiempo_barranquilla_min": 35,
+      "fuente": "Constructora Mundo Nuevo Verde",
+      "url": "https://lotesmiradordellago.com/",
+      "tipo_dato": "proyecto_loteo",
+      "destacados": [
+        "Publica NIT, Resolución de Licencia SPM-067-2025 y Matrícula Matriz 045-96654",
+        "Servicios urbanizados (agua, luz y alcantarillado) y 36 cuotas al 0% interés",
+        "Sin obligación de plazo mínimo para construir; cerca al casco urbano"
+      ],
+      "alertas": [
+        "Cuota inicial exigida del 40% ($22M), superior a otros proyectos campestres",
+        "Verificar ante la ORIP de Sabanalarga que el lote individual ya cuente con folio segregado"
+      ],
+      "descripcion": "Eco-condominio campestre de Constructora Mundo Nuevo Verde S.A.S. en Polonuevo, con transparencia documental destacable. Lotes estándar desde 500 m² ($55M) y tipo chalet con vista al lago desde $70M."
+    },
+    {
+      "id": "lote-011",
+      "titulo": "Lote Residencial en Zona de Expansión Vía Caracolí",
+      "municipio": "Malambo",
+      "sector": "Corredor Malambo – Caracolí",
+      "lat": 10.8684,
+      "lng": -74.8052,
+      "precio_cop": 56000000,
+      "area_m2": 200,
+      "precio_m2": 280000,
+      "tipo_suelo": "expansion",
+      "servicios": {
+        "agua": "en_gestion",
+        "energia": "disponible",
+        "gas": "en_gestion",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "medio",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 40,
+      "tiempo_barranquilla_min": 25,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/malambo/atlantico",
+      "tipo_dato": "referencia_mercado",
+      "destacados": [
+        "A 10–15 min del Aeropuerto Ernesto Cortissoz y Avenida Murillo",
+        "Alta demanda de vivienda de trabajadores del corredor industrial PIMSA",
+        "Alternativa económica dentro del Área Metropolitana de Barranquilla"
+      ],
+      "alertas": [
+        "Confirmar compatibilidad de uso residencial vs. industrial en el POT de Malambo",
+        "Revisar continuidad del servicio de acueducto en el sector específico"
+      ],
+      "descripcion": "Referencia de mercado para lote residencial individual de 200 m² en el eje de expansión Malambo–Caracolí, calibrada frente a predios de mayor escala en la zona. Interesante por su cercanía inmediata a Barranquilla."
+    },
+    {
+      "id": "lote-012",
+      "titulo": "Brisas de Baranoa – Lote Campestre",
+      "municipio": "Baranoa",
+      "sector": "Zona Campestre Baranoa",
+      "lat": 10.8021,
+      "lng": -74.9182,
+      "precio_cop": 60000000,
+      "area_m2": 300,
+      "precio_m2": 200000,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "en_gestion",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "desenglobe_en_tramite",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": true,
+      "cuota_inicial_pct": 25,
+      "tiempo_barranquilla_min": 35,
+      "fuente": "Urbos Group",
+      "url": "https://urbosgroup.com/ubicacion/atlantico/",
+      "tipo_dato": "proyecto_loteo",
+      "destacados": [
+        "Ubicado en el corredor de mayor consolidación campestre (La Cordialidad)",
+        "Precio por m² muy competitivo frente a condominios vecinos ($350k–$540k/m²)",
+        "Financiación directa con la comercializadora"
+      ],
+      "alertas": [
+        "Confirmar fecha de entrega de urbanismo, escritura individual y valor de administración proyectada"
+      ],
+      "descripcion": "Proyecto campestre de libre construcción en Baranoa comercializado por Urbos Group, con lotes desde 300 m² a partir de $60M. Posicionado como punto medio entre las parcelaciones económicas de Polonuevo y los clubes consolidados de Baranoa."
+    },
+    {
+      "id": "lote-013",
+      "titulo": "Lote Residencial en Expansión Urbana Vía La Cordialidad",
+      "municipio": "Galapa",
+      "sector": "Sector El Libertador / Vía La Cordialidad",
+      "lat": 10.8982,
+      "lng": -74.8854,
+      "precio_cop": 64000000,
+      "area_m2": 320,
+      "precio_m2": 200000,
+      "tipo_suelo": "expansion",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "medio",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 40,
+      "tiempo_barranquilla_min": 22,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/galapa/atlantico",
+      "tipo_dato": "referencia_mercado",
+      "destacados": [
+        "A solo 22 minutos de Barranquilla por La Cordialidad y Circunvalar de la Prosperidad",
+        "Valorización impulsada por Zona Franca ZOFIA y parques logísticos",
+        "Acceso a servicios públicos urbanos Triple A / Air-e / Gases del Caribe"
+      ],
+      "alertas": [
+        "Verificar norma PDOT de Galapa para asegurar que el predio permita vivienda unifamiliar y no sea exclusivamente industrial",
+        "Comprobar que no existan afectaciones viales por ampliación de calles"
+      ],
+      "descripcion": "Referencia de mercado para lote residencial urbanizable de 320 m² en la franja de expansión de Galapa (donde la tierra en bruto cotiza $50k–$120k/m² y urbanizada $180k–$250k/m²). Excelente conectividad metropolitana."
+    },
+    {
+      "id": "lote-014",
+      "titulo": "Lote en Horizontes de Jwaeirruku – Club Campestre",
+      "municipio": "Tubará",
+      "sector": "Vía al Mar / Complejo Jwaeirruku",
+      "lat": 10.9054,
+      "lng": -75.0082,
+      "precio_cop": 70000000,
+      "area_m2": 135,
+      "precio_m2": 518519,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "matricula_independiente",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 30,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/tubara/atlantico",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "Primera etapa entregada de El Poblado S.A.S. con club operando",
+        "Piscinas, spa, canchas de fútbol/vóley playa y administración baja (~$68.400/mes)",
+        "A 15 min de Puerto Velero y 30 min de Barranquilla por Vía al Mar"
+      ],
+      "alertas": [
+        "Área de 135 m² (10m x 13,5m) pensada para casa campestre compacta de 2 pisos",
+        "Verificar si incluye membresía activa al club y estado de paz y salvo de administración"
+      ],
+      "descripcion": "Lote escriturado de 135 m² en el conjunto Horizontes de Jwaeirruku (Tubará). Es la puerta de entrada más económica a un club campestre consolidado sobre el corredor costero Vía al Mar."
+    },
+    {
+      "id": "lote-015",
+      "titulo": "Lote de 1.000 m² en Conjunto Campestre La Bonga – Etapa 3",
+      "municipio": "Sabanagrande",
+      "sector": "Sector Mercedes / Sabanagrande",
+      "lat": 10.7942,
+      "lng": -74.7764,
+      "precio_cop": 83000000,
+      "area_m2": 1000,
+      "precio_m2": 83000,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "en_gestion",
+        "vias": "placa_huella"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 28,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/atlantico/baratos",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "Amplia área de 1.000 m² a solo $83.000/m²",
+        "Conjunto cerrado con administración moderada ($150.000/mes)",
+        "Todos los servicios públicos anunciados y cercanía a Barranquilla"
+      ],
+      "alertas": [
+        "Confirmar reglamento de construcción y si existen plazos o exigencias arquitectónicas",
+        "Verificar en visita presión de agua y estado de vías internas de la Etapa 3"
+      ],
+      "descripcion": "Lote de 1.000 m² en el Conjunto Campestre La Bonga (Etapa 3) en Sabanagrande (código FincaRaíz #101839). Gran relación metraje-precio para casa quinta familiar cerca de Barranquilla."
+    },
+    {
+      "id": "lote-016",
+      "titulo": "Condominio Campestre El Faro – Sector Santa Verónica",
+      "municipio": "Juan de Acosta",
+      "sector": "Santa Verónica / Cruce Sombrero Vueltiao",
+      "lat": 10.8625,
+      "lng": -75.0821,
+      "precio_cop": 90000000,
+      "area_m2": 300,
+      "precio_m2": 300000,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "en_gestion",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "medio",
+      "financiacion_directa": true,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 42,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/atlantico/baratos",
+      "tipo_dato": "proyecto_loteo",
+      "destacados": [
+        "Ubicado cerca a las playas de Santa Verónica y el Parador Sombrero Vueltiao",
+        "Concepto club campestre con piscinas y zona deportiva",
+        "Alta proyección turística para cabaña vacacional o renta corta"
+      ],
+      "alertas": [
+        "Validar licencia de parcelación, estado real de las obras de piscinas y suministro de agua en temporada seca"
+      ],
+      "descripcion": "Lotes campestres de 300 m² en el Condominio El Faro (código FincaRaíz #101295), en el corredor costero de Santa Verónica. Alternativa intermedia para invertir cerca de la playa sin superar los $100M."
+    },
+    {
+      "id": "lote-017",
+      "titulo": "Conjunto Campestre Las Encinas – Lote 900 m²",
+      "municipio": "Santo Tomás",
+      "sector": "Loma de Tío Ronco / Vía Oriental",
+      "lat": 10.7493,
+      "lng": -74.7725,
+      "precio_cop": 94500000,
+      "area_m2": 900,
+      "precio_m2": 105000,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "en_gestion",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": true,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 25,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/atlantico/baratos",
+      "tipo_dato": "proyecto_loteo",
+      "destacados": [
+        "Vías internas completamente asfaltadas y lago paisajístico",
+        "Solo $105.000/m² en lotes amplios de 700 a 900 m²",
+        "A 14 km del Aeropuerto Ernesto Cortissoz y 25 min de Barranquilla"
+      ],
+      "alertas": [
+        "Confirmar cuota de administración mensual y disponibilidad real de gas domiciliario"
+      ],
+      "descripcion": "Proyecto urbanizado Las Encinas en Santo Tomás (código FincaRaíz #100596), con vías pavimentadas, cancha de fútbol, gimnasio al aire libre y financiamiento flexible para lotes de gran formato."
+    },
+    {
+      "id": "lote-018",
+      "titulo": "Poblado Campestre Lagunamar – Condominio Club & Spa",
+      "municipio": "Baranoa",
+      "sector": "Vía La Cordialidad / Sector Peaje Baranoa",
+      "lat": 10.8124,
+      "lng": -74.9041,
+      "precio_cop": 100000000,
+      "area_m2": 278,
+      "precio_m2": 359712,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "matricula_independiente",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 35,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/baranoa/atlantico",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "Proyecto ya entregado con todas las zonas sociales operando (piscinas, spa, lago, playa artificial, canchas)",
+        "Vías pavimentadas, vigilancia 24/7 y ubicación cerca a la entrada principal",
+        "Precio de reventa competitivo frente a otros lotes del mismo condominio ($140M–$190M)"
+      ],
+      "alertas": [
+        "Cuota de administración mensual entre $180.000 y $280.000; presupuestar costo fijo",
+        "Verificar pago de peaje en La Cordialidad si se planea uso como vivienda diaria hacia Barranquilla"
+      ],
+      "descripcion": "Lote de 278 m² en el consolidado Poblado Campestre Lagunamar (El Poblado S.A.S.) en Baranoa. Ideal para quienes quieren construir de inmediato en un club terminado y con liquidez de reventa comprobada."
+    },
+    {
+      "id": "lote-019",
+      "titulo": "Lote Urbano Turístico Entrada Pradomar / Salgar",
+      "municipio": "Puerto Colombia",
+      "sector": "Entrada Puerto Colombia – Pradomar / Salgar",
+      "lat": 10.9965,
+      "lng": -74.9432,
+      "precio_cop": 120000000,
+      "area_m2": 200,
+      "precio_m2": 600000,
+      "tipo_suelo": "urbano",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 20,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/puerto-colombia/atlantico",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "Terreno plano con escritura pública libre de gravámenes",
+        "Ticket más accesible encontrado en el corredor turístico de Puerto Colombia",
+        "Cercanía a playas de Pradomar, Malecón del Mar y 20 min de Barranquilla"
+      ],
+      "alertas": [
+        "El anuncio indica acceso por entrada peatonal: confirmar servidumbre y si permite ingreso vehicular",
+        "Validar norma de altura y uso turístico/cabañas en Planeación de Puerto Colombia"
+      ],
+      "descripcion": "Lote plano de 200 m² en la entrada de Puerto Colombia por Pradomar, listado a $600.000/m². Rara oportunidad por debajo de $150M en un municipio con fuerte valorización tras las obras del Malecón."
+    },
+    {
+      "id": "lote-020",
+      "titulo": "Lote Urbano Comercial en Soledad 2000",
+      "municipio": "Soledad",
+      "sector": "Soledad 2000 / Corredor Comercial",
+      "lat": 10.9072,
+      "lng": -74.7874,
+      "precio_cop": 130000000,
+      "area_m2": 145,
+      "precio_m2": 896552,
+      "tipo_suelo": "comercial",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 20,
+      "fuente": "Properati",
+      "url": "https://www.properati.com.co/s/soledad-atlantico/campo/venta",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "Sector urbano de altísima densidad y flujo comercial en Soledad 2000",
+        "Ideal para locales en primer piso más apartamentos para renta",
+        "Servicios públicos completos y transporte masivo Transmetro cercano"
+      ],
+      "alertas": [
+        "Revisar paz y salvo de impuesto predial y servicios públicos (GC Inmobiliaria)",
+        "Verificar índice de ocupación y norma de parqueaderos si se construyen varios pisos"
+      ],
+      "descripcion": "Lote comercial de 145 m² en Soledad 2000 publicado en Properati. Estrategia enfocada en flujo de caja urbano: permite levantar locales + apartamentos con demanda constante de arriendo."
+    },
+    {
+      "id": "lote-021",
+      "titulo": "Altos de la Riviera – Lote 18 Sector Bajo Ostión",
+      "municipio": "Tubará",
+      "sector": "Km 21 Vía al Mar / Bajo Ostión",
+      "lat": 10.9335,
+      "lng": -74.9835,
+      "precio_cop": 135000000,
+      "area_m2": 300,
+      "precio_m2": 450000,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "en_gestion",
+        "energia": "disponible",
+        "gas": "no_confirmado",
+        "vias": "placa_huella"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "medio",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 20,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/tubara/atlantico",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "A solo 15–20 minutos del norte de Barranquilla y 7 min de la playa",
+        "Venta directa por propietario con administración muy baja ($40.000/mes)",
+        "300 m² en proyecto campestre de alta proyección sobre Km 21 Vía al Mar"
+      ],
+      "alertas": [
+        "Proyecto aún en desarrollo: verificar estado de avance de zonas sociales y disponibilidad de agua Triple A",
+        "Confirmar matrícula individual libre de limitaciones antes de firmar"
+      ],
+      "descripcion": "Lote de 300 m² (Lote N.° 18) en el proyecto campestre Altos de la Riviera, Km 21 Vía al Mar (Bajo Ostión, Tubará). Combina la cercanía casi urbana a Barranquilla con ambiente costero."
+    },
+    {
+      "id": "lote-022",
+      "titulo": "Nacientte Eco-Condominio – Km 55 Vía al Mar",
+      "municipio": "Piojó",
+      "sector": "El Cerrito / Km 55 Vía al Mar",
+      "lat": 10.7784,
+      "lng": -75.1582,
+      "precio_cop": 135000000,
+      "area_m2": 300,
+      "precio_m2": 450000,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "en_gestion",
+        "energia": "disponible",
+        "gas": "en_gestion",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "desenglobe_en_tramite",
+      "riesgo_juridico": "medio",
+      "financiacion_directa": true,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 42,
+      "fuente": "FincaRaíz / Mercado Libre",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/piojo/atlantico",
+      "tipo_dato": "proyecto_loteo",
+      "destacados": [
+        "Macroproyecto de 41 hectáreas con bosque tropical, lago, malecón y Garden Plaza",
+        "Punto equidistante (~40 min) entre Barranquilla y Cartagena sobre la Vía al Mar",
+        "Amenidades completas: coworking, spa, ciclorruta, muelle de pesca y piscinas"
+      ],
+      "alertas": [
+        "En portales se publica el valor por m² ($450.000/m² = $135M para 300 m²); confirmar lista oficial de precios por etapa",
+        "Verificar fiducia inmobiliaria o respaldo legal y fechas de entrega de infraestructura"
+      ],
+      "descripcion": "Eco-condominio campestre Nacientte en El Cerrito (Piojó), Km 55 de la Vía al Mar (código #91896). Apuesta por un perfil de segunda vivienda y rentas turísticas entre Barranquilla y Cartagena."
+    },
+    {
+      "id": "lote-023",
+      "titulo": "Lote Amplio en Villas de Palmarito – Vía al Mar",
+      "municipio": "Tubará",
+      "sector": "Canalete / Villas de Palmarito",
+      "lat": 10.8905,
+      "lng": -75.0365,
+      "precio_cop": 145000000,
+      "area_m2": 638,
+      "precio_m2": 227273,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "no_confirmado",
+        "vias": "placa_huella"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 35,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/tubara/atlantico",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "Sector ya consolidado de casas campestres con entrada exclusiva",
+        "Excelente precio por m² ($227.273/m²) para el corredor costero de Tubará",
+        "638 m² suficientes para casa amplia con piscina y jardín"
+      ],
+      "alertas": [
+        "Confirmar continuidad del suministro de agua y si el lote cuenta con acometidas instaladas",
+        "Revisar norma de cerramiento y retiros con la inmobiliaria (Martin Arango SAS)"
+      ],
+      "descripcion": "Lote de 638 m² en el barrio campestre consolidado Villas de Palmarito (Tubará). Gran alternativa frente a condominios más costosos, ofreciendo más del doble de área por un precio similar."
+    },
+    {
+      "id": "lote-024",
+      "titulo": "Lote con Vista al Mar – Urbanización Salinas del Rey",
+      "municipio": "Juan de Acosta",
+      "sector": "Salinas del Rey / Vía al Mar",
+      "lat": 10.8525,
+      "lng": -75.085,
+      "precio_cop": 159000000,
+      "area_m2": 500,
+      "precio_m2": 318000,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 45,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/juan-de-acosta/atlantico",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "Lote cuadrado (24,5m x 20m), nivelado y rellenado, listo para construir",
+        "Vista al mar y los 3 servicios públicos disponibles en destino internacional de kitesurf",
+        "Apto para vivienda vacacional, glamping o comercio turístico"
+      ],
+      "alertas": [
+        "Verificar que el predio esté fuera de franja de bajamar / bienes de uso público DIMAR",
+        "Revisar costos de construcción frente a salinidad costera"
+      ],
+      "descripcion": "Lote de 500 m² con vista al mar dentro de la Urbanización Salinas del Rey (Juan de Acosta), epicentro del kitesurf en el Caribe colombiano. Alta demanda de alquiler vacacional internacional."
+    },
+    {
+      "id": "lote-025",
+      "titulo": "Lote Urbano de Uso Mixto en Bello Mar",
+      "municipio": "Puerto Colombia",
+      "sector": "Bello Mar / Casco Urbano Puerto Colombia",
+      "lat": 10.9854,
+      "lng": -74.9522,
+      "precio_cop": 180000000,
+      "area_m2": 146,
+      "precio_m2": 1232877,
+      "tipo_suelo": "urbano",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 22,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/barranquilla/atlantico/baratos",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "Sobre vía principal en estrato 3, zona de renovación urbana y turística",
+        "Apto para vivienda multifamiliar o proyecto comercial pequeño",
+        "Todos los servicios urbanos consolidados"
+      ],
+      "alertas": [
+        "Precio por m² elevado ($1,23M/m²); requiere proyecto de 2 o 3 pisos para optimizar retorno",
+        "Confirmar linderos y área exacta en escritura (anuncio muestra 146 m² en texto y 157 m² en ficha)"
+      ],
+      "descripcion": "Lote urbano de 146 m² sobre vía principal en el sector Bello Mar de Puerto Colombia. Ubicación estratégica cerca del casco urbano y atractivos turísticos del municipio."
+    },
+    {
+      "id": "lote-026",
+      "titulo": "Ruitoque Ocean House – Lote Ecosostenible con Vista al Mar",
+      "municipio": "Tubará",
+      "sector": "Vía al Mar / Corredor Costero Tubará",
+      "lat": 10.9015,
+      "lng": -75.021,
+      "precio_cop": 210000000,
+      "area_m2": 300,
+      "precio_m2": 700000,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "en_gestion",
+        "energia": "en_gestion",
+        "gas": "no_confirmado",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "desenglobe_en_tramite",
+      "riesgo_juridico": "medio",
+      "financiacion_directa": true,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 25,
+      "fuente": "Ceta Company",
+      "url": "https://cetacompany.com.co/ruitoqueoceanhouse/",
+      "tipo_dato": "proyecto_loteo",
+      "destacados": [
+        "Separa con $5M, inicial 30% y financiación directa sin intereses hasta 36–48 cuotas",
+        "Condominio de 150 lotes con vista al mar, club de playa, cowork y enfoque solar",
+        "A 25 min de Barranquilla y 45 min de Cartagena"
+      ],
+      "alertas": [
+        "Precio por m² premium ($690k–$700k/m²); validar cronograma de entregas, fiducia y licencias ambientales",
+        "Confirmar especificaciones obligatorias de construcción y energías renovables"
+      ],
+      "descripcion": "Proyecto campestre premium de 3 etapas sobre la Vía al Mar (lotes de 300 a 1.200 m² desde $210M). Orientado a vivienda de descanso de alto perfil e inversión en rentas cortas."
+    },
+    {
+      "id": "lote-027",
+      "titulo": "Lote Urbano con Depósito en Barrio El Rosario",
+      "municipio": "Barranquilla",
+      "sector": "Barrio El Rosario / Centro – Suroriente",
+      "lat": 10.9814,
+      "lng": -74.7845,
+      "precio_cop": 220000000,
+      "area_m2": 154,
+      "precio_m2": 1428571,
+      "tipo_suelo": "comercial",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 10,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/barranquilla/atlantico/baratos",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "Dentro del perímetro urbano central de Barranquilla",
+        "Incluye estructura de depósito aprovechable para comercio o remodelación",
+        "Acceso inmediato a vías arteriales y transporte público"
+      ],
+      "alertas": [
+        "Verificar normativa patrimonial o de renovación del entorno del Centro Histórico / El Rosario",
+        "Evaluar costos de demolición o reforzamiento estructural antes de ofertar"
+      ],
+      "descripcion": "Lote urbano de 154 m² con depósito en el tradicional barrio El Rosario de Barranquilla. Muestra el piso real de precios para suelo urbano escriturado dentro de la ciudad ($1,43M/m²)."
+    },
+    {
+      "id": "lote-028",
+      "titulo": "Lote Frente al Mar en Punta Astilleros",
+      "municipio": "Piojó",
+      "sector": "Punta Astilleros / Vía al Mar",
+      "lat": 10.7962,
+      "lng": -75.1664,
+      "precio_cop": 280000000,
+      "area_m2": 1000,
+      "precio_m2": 280000,
+      "tipo_suelo": "rural",
+      "servicios": {
+        "agua": "pozo_o_tanque",
+        "energia": "en_gestion",
+        "gas": "no_confirmado",
+        "vias": "destapada"
+      },
+      "estado_juridico": "verificar",
+      "riesgo_juridico": "alto",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 100,
+      "tiempo_barranquilla_min": 45,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/piojo/atlantico",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "1.000 m² frente a una de las playas menos intervenidas del Atlántico",
+        "Precio por m² ($280.000/m²) muy inferior a Salgar o Puerto Colombia",
+        "Potencial para eco-hostal o cabañas boutique entre Barranquilla y Cartagena"
+      ],
+      "alertas": [
+        "Riesgo jurídico alto en predios frente al mar: exigir estudio de títulos completo (mínimo 20 años) y deslinde DIMAR",
+        "Confirmar distancia a redes eléctricas, agua potable y restricción ambiental costera"
+      ],
+      "descripcion": "Terreno de 1.000 m² frente al mar en Punta Astilleros (Piojó), cerca del corredor Vía al Mar. Gran potencial turístico con valor por m² atractivo, pero indispensable realizar debida diligencia jurídica exhaustiva."
+    },
+    {
+      "id": "lote-029",
+      "titulo": "Lote Amplio de Uso Mixto / Campestre en Galapa",
+      "municipio": "Galapa",
+      "sector": "Corredor Galapa – Vía La Cordialidad",
+      "lat": 10.9092,
+      "lng": -74.8685,
+      "precio_cop": 300000000,
+      "area_m2": 1570,
+      "precio_m2": 191083,
+      "tipo_suelo": "expansion",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "medio",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 20,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/barranquilla/atlantico/baratos",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "1.570 m² a menos de $200.000/m² dentro del área metropolitana",
+        "Potencial para vivienda quinta, pequeña bodega o subdivisión familiar",
+        "Conectividad rápida hacia Barranquilla y Circunvalar de la Prosperidad"
+      ],
+      "alertas": [
+        "Solicitar certificado de uso de suelo (PDOT Galapa) y verificar frente sobre vía pública",
+        "Confirmar si tiene acometidas instaladas o solo disponibilidad en vía"
+      ],
+      "descripcion": "Predio de 1.570 m² en el sector de Galapa publicado en FincaRaíz. Ofrece gran escala a 20 minutos de Barranquilla, ideal para comprador que busca combinar vivienda con bodega o taller."
+    },
+    {
+      "id": "lote-030",
+      "titulo": "Condominio Cerrado Reservas de San José – El Morro",
+      "municipio": "Tubará",
+      "sector": "El Morro / Caño Dulce – Puerto Velero",
+      "lat": 10.9145,
+      "lng": -75.011,
+      "precio_cop": 309300000,
+      "area_m2": 644,
+      "precio_m2": 480280,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "en_gestion",
+        "gas": "no_confirmado",
+        "vias": "placa_huella"
+      },
+      "estado_juridico": "desenglobe_en_tramite",
+      "riesgo_juridico": "medio",
+      "financiacion_directa": true,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 25,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/tubara/atlantico",
+      "tipo_dato": "proyecto_loteo",
+      "destacados": [
+        "A solo 3 min de Puerto Velero y 1,2 km de Playa Caño Dulce",
+        "Lotes amplios desde 644 m² a tarifa fija de $480.000/m² según plano de desenglobe",
+        "Acceso a agua y transformador eléctrico principal en condominio cerrado"
+      ],
+      "alertas": [
+        "Cada propietario asume la acometida eléctrica desde el transformador principal hasta su lote",
+        "Verificar aprobación final de desenglobe y valor de expensas comunes"
+      ],
+      "descripcion": "Lotes desde 644 m² en el Condominio Cerrado Reservas de San José (El Morro, Tubará), a 25 minutos de Barranquilla. Excelente balance entre tamaño de parcela y cercanía a las playas de Puerto Velero."
+    },
+    {
+      "id": "lote-031",
+      "titulo": "Lote Comercial en Barrio José Antonio Galán",
+      "municipio": "Barranquilla",
+      "sector": "Sur / Barrio José Antonio Galán",
+      "lat": 10.9421,
+      "lng": -74.8083,
+      "precio_cop": 340000000,
+      "area_m2": 600,
+      "precio_m2": 566667,
+      "tipo_suelo": "comercial",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 15,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/barranquilla/atlantico/baratos",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "600 m² urbanos en Barranquilla a $566.667/m² (un tercio del valor del Norte)",
+        "Alto tráfico comercial: viable para parqueadero, bodega o multifamiliar",
+        "Totalmente servido por redes urbanas de Barranquilla"
+      ],
+      "alertas": [
+        "Consultar norma POT de Barranquilla para el polígono específico y verificar afectaciones de arroyos",
+        "Exigir certificado de libertad y tradición y paz y salvo de valorización distrital"
+      ],
+      "descripcion": "Lote urbano de 600 m² en el sur de Barranquilla (José Antonio Galán) con alto tráfico comercial. Alternativa urbana de gran metraje para construir vivienda más renta comercial."
+    },
+    {
+      "id": "lote-032",
+      "titulo": "Lote Esquinero en Villas de Santa Verónica – 100 m Playa",
+      "municipio": "Juan de Acosta",
+      "sector": "Villas de Santa Verónica / Club Náutico",
+      "lat": 10.8655,
+      "lng": -75.0705,
+      "precio_cop": 345000000,
+      "area_m2": 846,
+      "precio_m2": 407801,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "matricula_independiente",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 40,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/juan-de-acosta/atlantico",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "Lote esquinero de 846 m² (18m x 47m) totalmente urbanizado con portería",
+        "A solo 100 metros de la playa, cerca al Club Náutico de Juan de Acosta",
+        "Acometidas listas de agua, energía y gas natural"
+      ],
+      "alertas": [
+        "Confirmar cuota de administración de la urbanización y reglamento de copropiedad",
+        "Verificar retiros por ser lote esquinero y normatividad costera"
+      ],
+      "descripcion": "Lote esquinero de 846 m² en la reconocida urbanización cerrada Villas de Santa Verónica, sobre la Vía al Mar. Gran potencial de valorización turística y construcción de villa vacacional de lujo."
+    },
+    {
+      "id": "lote-033",
+      "titulo": "Lote Comercial e Industrial en Corregimiento Juan Mina",
+      "municipio": "Barranquilla",
+      "sector": "Juan Mina / Corredor Circunvalar de la Prosperidad",
+      "lat": 10.9584,
+      "lng": -74.8921,
+      "precio_cop": 400000000,
+      "area_m2": 760,
+      "precio_m2": 526316,
+      "tipo_suelo": "comercial",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "en_gestion",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 18,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/barranquilla/atlantico/baratos",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "760,41 m² en el principal corredor de expansión logística de Barranquilla",
+        "Ideal para bodega, taller, centro de acopio o inversión patrimonial",
+        "Conexión directa a la Circunvalar y Vía a Juan Mina"
+      ],
+      "alertas": [
+        "Validar si el predio requiere adecuación de suelo o rellenos y confirmar potencia eléctrica disponible",
+        "Uso principalmente comercial/industrial; confirmar si se desea componente habitacional"
+      ],
+      "descripcion": "Terreno de 760 m² en Juan Mina (Barranquilla), corredor con fuerte dinamismo empresarial y de parques logísticos. Atractivo para emprendedores o inversionistas que buscan renta industrial."
+    },
+    {
+      "id": "lote-034",
+      "titulo": "Condominio Campestre Pie Lago – Vía Salgar",
+      "municipio": "Puerto Colombia",
+      "sector": "Corredor Salgar / 5 min de Salgar",
+      "lat": 11.0158,
+      "lng": -74.9184,
+      "precio_cop": 410000000,
+      "area_m2": 520,
+      "precio_m2": 788462,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "matricula_independiente",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 15,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/puerto-colombia/atlantico",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "A solo 10–15 min del norte de Barranquilla y 5 min de las playas de Salgar",
+        "Acometidas listas de servicios públicos en condominio campestre consolidado",
+        "El propietario recibe permuta parcial (vivienda o vehículos)"
+      ],
+      "alertas": [
+        "Presupuestar administración mensual de conjunto estrato 5–6 y costos de diseño arquitectónico bajo reglamento",
+        "Verificar área exacta (ficha 500 m², texto 520 m²)"
+      ],
+      "descripcion": "Lote de 520 m² en el Condominio Campestre Pie Lago (Puerto Colombia), a pocos minutos del Corredor Universitario y Salgar. Uno de los enclaves residenciales de mayor liquidez y valorización del Atlántico."
+    },
+    {
+      "id": "lote-035",
+      "titulo": "Lote en Conjunto Cerrado Vía Sabanilla / Lagos del Caujaral",
+      "municipio": "Puerto Colombia",
+      "sector": "Sabanilla / Cercanía Lago de Caujaral",
+      "lat": 11.0162,
+      "lng": -74.8825,
+      "precio_cop": 450000000,
+      "area_m2": 1131,
+      "precio_m2": 397878,
+      "tipo_suelo": "campestre",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "no_confirmado",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "matricula_independiente",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 15,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/puerto-colombia/atlantico",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "1.131 m² en conjunto cerrado a solo $397.878/m² (muy por debajo del promedio de Caujaral)",
+        "A 15 min de Barranquilla, cerca de colegios del Corredor Universitario y Lago de Caujaral",
+        "Entrega inmediata y servicios independientes (incluye solución solar)"
+      ],
+      "alertas": [
+        "Confirmar si la energía es exclusivamente por paneles solares o también tiene red Air-e",
+        "Validar estado del alcantarillado o requisito de pozo séptico en el conjunto"
+      ],
+      "descripcion": "Amplio lote de 1.131 m² en conjunto cerrado sobre la vía a Sabanilla, próximo a Lagos de Caujaral. Gran oportunidad por m² en el sector más exclusivo del corredor norte metropolitano."
+    },
+    {
+      "id": "lote-036",
+      "titulo": "Lote Esquinero Zona Norte – Sector Buenavista",
+      "municipio": "Barranquilla",
+      "sector": "Buenavista / Localidad Riomar",
+      "lat": 11.0132,
+      "lng": -74.8274,
+      "precio_cop": 880860713,
+      "area_m2": 518,
+      "precio_m2": 1700503,
+      "tipo_suelo": "urbano",
+      "servicios": {
+        "agua": "disponible",
+        "energia": "disponible",
+        "gas": "disponible",
+        "vias": "pavimentada"
+      },
+      "estado_juridico": "escritura_publica",
+      "riesgo_juridico": "bajo",
+      "financiacion_directa": false,
+      "cuota_inicial_pct": 30,
+      "tiempo_barranquilla_min": 5,
+      "fuente": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/venta/lotes/barranquilla/atlantico",
+      "tipo_dato": "listado_real",
+      "destacados": [
+        "Ubicado sobre dos vías principales en el polo comercial y residencial Buenavista",
+        "Apto para residencia de alto nivel o edificio comercial/apartamentos boutique",
+        "Referente de techo de precio del suelo urbano consolidado en Barranquilla Norte"
+      ],
+      "alertas": [
+        "Ticket premium ($880,9M) con alta carga predial de estrato 6",
+        "Verificar índice de construcción y cesiones POT antes de proyectar edificio"
+      ],
+      "descripcion": "Lote urbano de 518 m² en Buenavista (Riomar, Barranquilla) a $1,70M/m². Sirve como punto de contraste real frente a los precios del suelo en municipios aledaños del Atlántico."
+    }
+  ]
+}

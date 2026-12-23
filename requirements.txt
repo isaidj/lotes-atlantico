@@ -1,0 +1,8 @@
+# Lotes Atlántico — Dependencias Python
+#
+# El pipeline completo (scraper, normalizador, CLI, validador de datos,
+# empaquetador HTML y suite de pruebas) funciona 100% con la librería estándar
+# de Python 3.12+, sin requerir instalaciones externas obligatorias.
+#
+# Dependencias opcionales para desarrollo / pruebas extendidas:
+# pytest>=8.0.0

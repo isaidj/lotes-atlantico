@@ -1,0 +1,198 @@
+{
+  "benchmarks_colombia": {
+    "anio": 2026,
+    "smmlv_cop": 1750905,
+    "tope_vis_smmlv": 150,
+    "tope_vis_resto_atlantico_smmlv": 135,
+    "precio_apto_vis_baq_cop": 262635750,
+    "precio_apto_vis_resto_atlantico_cop": 236372175,
+    "precio_apto_novis_baq_cop": 420000000,
+    "cuota_inicial_apto_pct": 30,
+    "tasa_hipotecaria_ea_pct": 14.8,
+    "tasa_hipotecaria_fna_ea_pct": 12.25,
+    "tasa_financiacion_lote_ea_pct": 17.5,
+    "inflacion_anual_pct": 6.62,
+    "valorizacion_vivienda_baq_anual_pct": 10.26,
+    "administracion_apto_mensual_cop": 445000,
+    "arriendo_equivalente_mensual_cop": 2350000,
+    "costo_construccion_m2_gris_cop": 2050000,
+    "costo_construccion_m2_terminada_cop": 3400000,
+    "gastos_escrituracion_pct": 3.4,
+    "gastos_escrituracion_comprador_sin_hipoteca_pct": 2.1,
+    "costo_ctl_electronico_cop": 23000,
+    "desglose_escrituracion": {
+      "derechos_notariales_tarifa": "3 por mil sobre el excedente de $259.300 + $30.900 base + 19% IVA + recaudo SNR/Fondo (50% comprador / 50% vendedor por ley, Art. 1862 C.C., Res. SNR RES-2026-000964-6)",
+      "impuesto_registro_atlantico": "0,5% a 1,0% liquidado en Boleta Fiscal ante la Gobernación del Atlántico (por ley 50/50 según Art. 227 Ley 223/1995; por costumbre de mercado suele pactarse 100% comprador)",
+      "derechos_registro_orip": "Tarifa escalonada 2026 entre 9,11 y 13,33 por mil según cuantía + 2% sistematización (Res. SNR RES-2026-001726-6, a cargo del comprador/solicitante)",
+      "retencion_en_la_fuente": "1,0% sobre el valor de venta, exclusivamente a cargo del vendedor persona natural ante el notario (Art. 398 Estatuto Tributario)"
+    },
+    "fuentes_economicas": [
+      "Presidencia / Ministerio del Trabajo — Decreto 1469 de 2025 y Decreto 0159 de 2026 (SMMLV 2026: $1.750.905 COP)",
+      "Ministerio de Vivienda — Decreto 1077 de 2015 y Decreto 1467 de 2019 (Tope VIS 150 SMMLV en aglomeración urbana de Barranquilla y 135 SMMLV en resto del país)",
+      "DANE — Índice de Precios al Consumidor (IPC) noviembre 2026 (variación anual 6,62%) e Índice de Precios de la Vivienda Nueva (IPVN) III trim. 2026 Barranquilla AM (+10,26% anual)",
+      "Superintendencia Financiera de Colombia / Hola CasaClara (corte 11 dic. 2026: tasas hipotecarias en pesos entre 12,25% E.A. en FNA y 14,83%-15,89% E.A. en banca comercial)",
+      "Aptologia (informes diciembre 2026 Barranquilla: mediana venta apartamento $450M / $4,47M m², mediana arriendo 60-79 m² $2,35M, mediana administración $445.000)",
+      "Cementos Argos / Camacol (2026: costos de construcción obra gris $1,85M-$2,25M/m² y terminada estándar $3,1M-$3,8M/m²)",
+      "Superintendencia de Notariado y Registro (SNR) — Resoluciones RES-2026-000964-6 (tarifas notariales 2026) y RES-2026-001726-6 (tarifas registrales 2026 y CTL electrónico $23.000)"
+    ]
+  },
+  "checklist_legal": [
+    {
+      "id": "ctl-snr",
+      "categoria": "Jurídico y Titularidad",
+      "prioridad": "critica",
+      "titulo": "Certificado de Tradición y Libertad (SNR) vigente",
+      "por_que": "Es la hoja de vida jurídica oficial del lote. Confirma quién es el verdadero dueño con pleno dominio y revela hipotecas, embargos, demandas, patrimonio de familia, usufructos o medidas de extinción de dominio.",
+      "como_verificar": "Pide el número de Matrícula Inmobiliaria (en Atlántico inicia con 040- para Barranquilla o 045- para Sabanalarga) y descarga tú mismo un certificado reciente en línea ($23.000 COP en 2026) directamente en el portal de la SNR. Revisa mínimo los últimos 10 a 20 años de anotaciones.",
+      "url_oficial": "https://certificados.supernotariado.gov.co/certificado/inicio.snr",
+      "alerta_roja": "Que el vendedor se niegue a dar la matrícula inmobiliaria, entregue un PDF viejo sin validar el PIN, o aparezcan embargos vigentes, hipotecas sin cancelar o afectaciones judiciales."
+    },
+    {
+      "id": "falsa-tradicion-posesion",
+      "categoria": "Jurídico y Titularidad",
+      "prioridad": "critica",
+      "titulo": "Descartar falsa tradición, derechos de posesión y sucesiones ilíquidas",
+      "por_que": "En el Atlántico —especialmente en zona costera (Tubará, Juan de Acosta, Piojó), rural y periferias de Soledad/Malambo— abundan lotes vendidos por 'compraventa de derechos y acciones', 'mejoras en terreno ajeno' o herencias sin liquidar. Comprar así NO te hace propietario pleno y te impide sacar crédito o licencia de construcción.",
+      "como_verificar": "Lee las anotaciones del Certificado de Tradición y Libertad buscando expresiones como 'falsa tradición', 'venta de cosa ajena', 'derechos herenciales', 'posesión' o 'comunidad en proindiviso'. Exige estudio de títulos por abogado inmobiliario y verificación de que el lote tenga matrícula individual (desenglobado).",
+      "url_oficial": "https://www.supernotariado.gov.co/atencion-servicios-ciudadania/tramites-y-servicios/",
+      "alerta_roja": "Ofertas muy por debajo del mercado que solo entregan 'carta de venta', 'promesa autenticada en notaría' sin escritura pública registrada, o ventas de 'porcentaje en común y proindiviso' sin desenglobe."
+    },
+    {
+      "id": "catastro-amb-igac",
+      "categoria": "Catastral y Predial",
+      "prioridad": "critica",
+      "titulo": "Consulta catastral y coincidencia de áreas (Catastro Barranquilla / AMB / IGAC)",
+      "por_que": "Verifica que la referencia catastral, el área del terreno, la dirección/vereda y el avalúo catastral coincidan con la escritura pública y el folio de matrícula. Diferencias fuertes de área bloquean licencias y futuras ventas.",
+      "como_verificar": "Identifica el gestor catastral del municipio: en Barranquilla consulta Catastro Distrital; en municipios metropolitanos habilitados como Puerto Colombia y Galapa consulta el Área Metropolitana de Barranquilla (AMB); en el resto del Atlántico consulta el IGAC. Verifica el avalúo catastral porque es el piso mínimo de escrituración.",
+      "url_oficial": "https://www.ambq.gov.co/gestion-catastral/",
+      "alerta_roja": "Diferencias superiores al 5%-10% entre el área de la escritura, el recibo predial y lo medido en campo, o predios que no existen en la base catastral ni tienen ficha predial."
+    },
+    {
+      "id": "pot-uso-suelo",
+      "categoria": "Urbanístico y POT",
+      "prioridad": "critica",
+      "titulo": "Concepto de Norma Urbanística y Uso de Suelo (POT / PBOT / EOT)",
+      "por_que": "Define qué se puede construir legalmente en el lote (vivienda unifamiliar, multifamiliar, comercio, industria o nada si es zona de protección), índices de ocupación/construcción, alturas, retiros y si el suelo es urbano, de expansión o rural.",
+      "como_verificar": "Solicita un Concepto de Norma Urbanística y Uso de Suelo ante la Secretaría de Planeación municipal o ante una Curaduría Urbana (en Barranquilla existen Curadurías 1 y 2) usando la referencia catastral y matrícula inmobiliaria.",
+      "url_oficial": "https://curaduria1barranquilla.com/tramites/otras-actuaciones/",
+      "alerta_roja": "Lotes vendidos como 'residenciales' que en el POT/EOT figuran como suelo de protección ambiental, reserva vial, zona industrial incompatible o suelo rural agrícola donde no se permite vivienda densa."
+    },
+    {
+      "id": "licencia-parcelacion-subdivision",
+      "categoria": "Urbanístico y POT",
+      "prioridad": "critica",
+      "titulo": "Licencia de Urbanización, Parcelación o Subdivisión (Decreto 1077 de 2015)",
+      "por_que": "Todo proyecto que divida un terreno grande en lotes individuales (urbanizaciones o parcelaciones campestres en Tubará, Juan de Acosta, Baranoa, Sabanagrande, Santo Tomás o Polonuevo) requiere licencia ejecutoriada. Sin licencia aprobada, el loteo es ilegal y no podrás escriturar individualmente ni construir con permiso.",
+      "como_verificar": "Exige copia de la resolución de licencia de urbanización, parcelación o subdivisión expedida por Planeación Municipal o Curaduría Urbana, verifica que esté vigente y ejecutoriada, y confirma los planos aprobados y cesiones obligatorias (vías y zonas verdes).",
+      "url_oficial": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77216",
+      "alerta_roja": "Desarrolladores que prometen 'la licencia está en trámite' mientras piden el 100% del pago sin fiducia inmobiliaria, o que dividen fincas rurales en lotes pequeños por debajo de la Unidad Agrícola Familiar (UAF) sin permiso."
+    },
+    {
+      "id": "rondas-hidricas-riesgo-cra",
+      "categoria": "Ambiental y Riesgo",
+      "prioridad": "critica",
+      "titulo": "Rondas hídricas, arroyos, ciénagas y mapas de riesgo (C.R.A.)",
+      "por_que": "El Atlántico presenta riesgos específicos de arroyos torrenciales (Barranquilla, Soledad, Malambo), zonas inundables del río Magdalena y complejos cenagosos (Mallorquín, Santo Tomás, Palmar de Varela, Guájaro), erosión costera (Salgar, Tubará, Santa Verónica) y remoción en masa (Piojó, Usiacurí).",
+      "como_verificar": "Consulta los mapas de susceptibilidad de amenazas (inundación, erosión y remoción en masa) y resoluciones de acotamiento de rondas hídricas de la Corporación Autónoma Regional del Atlántico (C.R.A.). En zona costera verifica que no invada bienes de uso público / baja mar (DIMAR).",
+      "url_oficial": "https://www.crautonoma.gov.co/ambiental/mapas-de-susceptibilidad-de-amenazas-en-el-departamento-del-atlantico",
+      "alerta_roja": "Lotes ubicados en depresiones naturales, a menos de 30 metros de arroyos, caños o humedales, con evidencias de relleno reciente sobre ciénaga o sobre laderas agrietadas."
+    },
+    {
+      "id": "factibilidad-agua-alcantarillado",
+      "categoria": "Servicios Públicos",
+      "prioridad": "critica",
+      "titulo": "Disponibilidad y factibilidad escrita de acueducto y alcantarillado",
+      "por_que": "Un lote sin agua potable ni manejo sanitario pierde valor y puede resultar imposible de licenciar para vivienda. En Barranquilla y 14 municipios opera Triple A; en Malambo opera Aguas de Malambo (Grupo EPM). En zonas rurales costeras las redes no siempre llegan hasta el predio.",
+      "como_verificar": "Exige al vendedor la certificación escrita de disponibilidad inmediata de servicios emitida por Triple A o Aguas de Malambo (no aceptes promesas verbales). Si no hay alcantarillado, verifica ante Planeación/CRA si está permitido sistema séptico y qué área mínima exige.",
+      "url_oficial": "https://www.aaa.com.co/donde-estamos/",
+      "alerta_roja": "Vendedores que dicen 'el tubo pasa por la carretera principal' sin factibilidad escrita, o parcelaciones campestres que dependen permanentemente de carrotanques costosos."
+    },
+    {
+      "id": "factibilidad-energia-gas",
+      "categoria": "Servicios Públicos",
+      "prioridad": "alta",
+      "titulo": "Factibilidad de energía eléctrica (Air-e) y gas natural (Gases del Caribe)",
+      "por_que": "Llevar energía desde una red lejana o instalar un transformador propio en lotes suburbanos/campestres puede costar entre $15 millones y más de $50 millones COP adicionales que no estaban en tu presupuesto.",
+      "como_verificar": "Verifica visualmente la distancia a postes de baja tensión y solicita concepto de factibilidad o disponibilidad ante Air-e (energía) y Gases del Caribe (gas natural). En conjuntos campestres confirma en escritura que las redes internas y transformadores los entrega el urbanizador.",
+      "url_oficial": "https://www.gascaribe.com/productos-y-servicios/",
+      "alerta_roja": "Conexiones artesanales o 'pegues' informales del vecino, transformadores saturados sin cupo de carga o promesas de energización sin obra civil iniciada."
+    },
+    {
+      "id": "paz-salvo-predial-valorizacion",
+      "categoria": "Tributario y Financiero",
+      "prioridad": "alta",
+      "titulo": "Paz y salvo de Impuesto Predial, Valorización y cuotas de administración",
+      "por_que": "Para firmar escritura pública la notaría exige paz y salvo del Impuesto Predial Unificado al día. Además, deudas de contribución por valorización o cuotas atrasadas en condominios campestres pueden trasladarse en la práctica al nuevo dueño o frenar el trámite.",
+      "como_verificar": "Descarga el estado de cuenta predial con la referencia catastral en la Secretaría de Hacienda de la Alcaldía correspondiente (Barranquilla, Puerto Colombia, Soledad, Galapa, etc.) y exige paz y salvo original de administración si pertenece a propiedad horizontal.",
+      "url_oficial": "https://www.barranquilla.gov.co/",
+      "alerta_roja": "Atrasos de varios años en impuesto predial, procesos de cobro coactivo municipal en curso o deudas ocultas de valorización por obras viales cercanas."
+    },
+    {
+      "id": "levantamiento-topografico-linderos",
+      "categoria": "Técnico y Campo",
+      "prioridad": "alta",
+      "titulo": "Levantamiento topográfico, mojones físicos y visita en temporada de lluvia",
+      "por_que": "Confirma que los metros cuadrados que pagas realmente existen en el terreno, que no hay invasiones de vecinos ni servidumbres ocultas (caminos, gasoductos, líneas de alta tensión) y revela drenaje natural del suelo.",
+      "como_verificar": "Contrata un topógrafo con equipo GNSS/estación total para replantear mojones según los linderos de la escritura y el plano catastral (IGAC/AMB). Recorre el lote a pie, habla con vecinos colindantes y visítalo tras una lluvia fuerte.",
+      "url_oficial": "https://www.igac.gov.co/catastro-multiproposito/inicio",
+      "alerta_roja": "Cercas corridas por vecinos, senderos usados por la comunidad atravesando el predio, torres de alta tensión con franja de servidumbre o empozamiento severo de agua."
+    },
+    {
+      "id": "estudio-suelos-salinidad-geotecnia",
+      "categoria": "Técnico y Campo",
+      "prioridad": "media",
+      "titulo": "Evaluación de suelos, nivel freático y exposición a salinidad",
+      "por_que": "El tipo de suelo puede cambiar el costo de cimentación hasta en un 30%-40%. En el Atlántico existen arcillas expansivas (suroccidente, Galapa, Baranoa), nivel freático alto en zonas ribereñas/cenagosas y corrosión salina fuerte en la franja costera.",
+      "como_verificar": "Antes de cerrar lotes de mayor valor o con pendiente/relleno, realiza apiques exploratorios o contrata un estudio preliminar geotécnico y consulta la zonificación de suelos y amenazas ambientales de la CRA.",
+      "url_oficial": "https://www.crautonoma.gov.co/ambiental/ordenamiento-del-recurso-hidrico",
+      "alerta_roja": "Terrenos rellenados con escombros sin compactación técnica, grietas visibles en muros de casas vecinas (señal de arcilla expansiva) o agua subterránea aflorando a poca profundidad."
+    },
+    {
+      "id": "promesa-escritura-registro",
+      "categoria": "Cierre y Escrituración",
+      "prioridad": "critica",
+      "titulo": "Promesa de compraventa blindada, escritura por valor real y registro ORIP",
+      "por_que": "En Colombia la propiedad de un lote solo se transfiere cuando la escritura pública se inscribe en la Oficina de Registro de Instrumentos Públicos (ORIP). Además, escriturar por debajo del valor real vulnera el Art. 90 del Estatuto Tributario y expone a sanciones de hasta 4x la base gravable.",
+      "como_verificar": "Firma promesa de compraventa con arras, fecha/hora/notaría exacta, saneamiento por evicción y cláusula condicionada a estudio de títulos limpio. Liquida y paga la Boleta Fiscal (Impuesto de Registro) ante la Gobernación del Atlántico y radica en la ORIP dentro de los 2 meses posteriores a la escritura para evitar intereses moratorios.",
+      "url_oficial": "https://portalimpuestos.atlantico.gov.co/",
+      "alerta_roja": "Vendedores que exigen escriturar por el avalúo catastral muy por debajo del precio real, recibir efectivo sin trazabilidad bancaria o dejar la escritura sin registrar."
+    }
+  ],
+  "portales_base": [
+    {
+      "id": "fincaraiz",
+      "nombre": "FincaRaíz",
+      "url_atlantico": "https://www.fincaraiz.com.co/venta/lotes/atlantico",
+      "url_barranquilla": "https://www.fincaraiz.com.co/venta/lotes/barranquilla/atlantico",
+      "fortaleza": "Mayor inventario de lotes urbanos, campestres e industriales en todo el Atlántico con filtros por municipio, barrio y estrato."
+    },
+    {
+      "id": "metrocuadrado",
+      "nombre": "Metrocuadrado",
+      "url_atlantico": "https://www.metrocuadrado.com/lote/venta/dep-atlantico/",
+      "url_barranquilla": "https://www.metrocuadrado.com/lotes/venta/barranquilla/",
+      "fortaleza": "Fuerte presencia de inmobiliarias tradicionales en Barranquilla, Puerto Colombia (Salgar/Sabanilla) y Juan de Acosta, con referencias de avalúos."
+    },
+    {
+      "id": "mercadolibre",
+      "nombre": "Mercado Libre Inmuebles",
+      "url_atlantico": "https://listado.mercadolibre.com.co/inmuebles/terrenos-y-lotes/venta/atlantico/",
+      "url_barranquilla": "https://listado.mercadolibre.com.co/inmuebles/terrenos-y-lotes/venta/atlantico/barranquilla/",
+      "fortaleza": "Abundante oferta de trato directo con propietarios y parcelaciones económicas en municipios intermedios (Galapa, Santo Tomás, Tubará, Sabanagrande)."
+    },
+    {
+      "id": "properati",
+      "nombre": "Properati",
+      "url_atlantico": "https://www.properati.com.co/s/atlantico-colombia/campo/venta",
+      "url_barranquilla": "https://www.properati.com.co/s/barranquilla-atlantico/campo/venta",
+      "fortaleza": "Excelente desglose estadístico por municipio y rango de precio en Atlántico (~780 lotes activos en el departamento)."
+    },
+    {
+      "id": "ciencuadras",
+      "nombre": "Ciencuadras",
+      "url_atlantico": "https://www.ciencuadras.com/venta/atlantico/lote",
+      "url_barranquilla": "https://www.ciencuadras.com/venta/barranquilla/lote",
+      "fortaleza": "Respaldo de ecosistema bancario (Grupo Bolívar / Davivienda), simuladores de gastos notariales e inventario verificado de inmobiliarias."
+    }
+  ]
+}

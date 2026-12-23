@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lotes Atlántico — Mapa e Inteligencia de Terrenos en Barranquilla y el Atlántico</title>
+  <meta name="description" content="Explora, compara y evalúa terrenos en venta en Barranquilla y los municipios del Atlántico. Compara comprar lote hoy frente a ahorrar 5 años para la cuota inicial de un apartamento.">
+
+  <!-- Google Fonts: Fraunces (Editorial Display) + Plus Jakarta Sans (UI) + JetBrains Mono (Cifras COP / m²) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Leaflet 1.9.4 (con fallback SVG cartográfico si el entorno está sin red) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+
+  <!-- Estilos propios -->
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- ================================================================
+         BARRA SUPERIOR DE NAVEGACIÓN
+         ================================================================ -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+            <line x1="9" y1="3" x2="9" y2="18"></line>
+            <line x1="15" y1="6" x2="15" y2="21"></line>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1 class="brand-title">Lotes Atlántico</h1>
+          <span class="brand-sub">Barranquilla &amp; Departamento · Colombia</span>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Vistas principales">
+        <button class="nav-tab active" data-view="explorer" id="tab-explorer" type="button" aria-current="page">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Mapa y Lotes
+        </button>
+        <button class="nav-tab" data-view="zonas" id="tab-zonas" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          Zonas del Atlántico
+        </button>
+        <button class="nav-tab" data-view="simulador" id="tab-simulador" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          Simulador: Lote vs. Apto
+        </button>
+        <button class="nav-tab" data-view="legal" id="tab-legal" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Guía Legal
+        </button>
+        <button class="nav-tab" data-view="saved" id="tab-saved" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          Mis Lotes
+          <span class="tab-badge" id="saved-count-badge">0</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="btn btn-sm" id="btn-open-portals" type="button" title="Abrir búsquedas en vivo en FincaRaíz, Metrocuadrado, Mercado Libre, Properati y Ciencuadras">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          Buscar en Portales
+        </button>
+        <button class="btn btn-primary btn-sm" id="btn-quick-add" type="button">
+          + Agregar lote
+        </button>
+      </div>
+    </header>
+
+    <!-- ================================================================
+         VISTA 1: MAPA EXPLORADOR SPLIT-SCREEN
+         ================================================================ -->
+    <main class="view-panel map-view active" id="view-explorer">
+      <aside class="explorer-sidebar" aria-label="Filtros y catálogo de terrenos">
+        <div class="sidebar-filters">
+          <div class="search-row">
+            <div class="search-input-wrap">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input class="input" id="filter-search" type="search" aria-label="Buscar terrenos por municipio, sector o proyecto" placeholder="Municipio, sector, proyecto (ej. Tubará, Vía al Mar)...">
+            </div>
+            <button class="btn btn-sm" id="btn-toggle-filters" type="button" aria-expanded="true" title="Mostrar u ocultar filtros">
+              Filtros
+            </button>
+          </div>
+
+          <div class="filters-collapsible" id="filters-collapsible">
+            <!-- Presupuesto máximo -->
+            <div class="field">
+              <label for="filter-max-budget">
+                <span>Presupuesto máximo</span>
+                <span class="mono" id="filter-budget-label" style="color:var(--accent-terracotta);font-weight:700;">Sin límite</span>
+              </label>
+              <input id="filter-max-budget" type="range" min="20" max="520" step="10" value="520">
+            </div>
+
+            <!-- Municipio y Área mínima -->
+            <div class="filter-grid-2">
+              <div class="field">
+                <label for="filter-municipality">Municipio</label>
+                <select class="select" id="filter-municipality">
+                  <option value="">Todos los municipios</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="filter-min-area">Área mínima</label>
+                <select class="select" id="filter-min-area">
+                  <option value="0">Cualquier área</option>
+                  <option value="100">Desde 100 m²</option>
+                  <option value="200">Desde 200 m²</option>
+                  <option value="300">Desde 300 m²</option>
+                  <option value="500">Desde 500 m²</option>
+                  <option value="1000">Desde 1.000 m²</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Precio máximo por m² -->
+            <div class="filter-grid-2">
+              <div class="field">
+                <label for="filter-max-m2">Precio máx. / m²</label>
+                <select class="select" id="filter-max-m2">
+                  <option value="0">Sin tope / m²</option>
+                  <option value="150000">Hasta $150 mil / m²</option>
+                  <option value="300000">Hasta $300 mil / m²</option>
+                  <option value="500000">Hasta $500 mil / m²</option>
+                  <option value="900000">Hasta $900 mil / m²</option>
+                  <option value="1500000">Hasta $1,5 M / m²</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="filter-max-time">Tiempo a Barranquilla</label>
+                <select class="select" id="filter-max-time">
+                  <option value="0">Cualquier distancia</option>
+                  <option value="25">Hasta 25 min</option>
+                  <option value="40">Hasta 40 min</option>
+                  <option value="60">Hasta 60 min</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Tipo de suelo -->
+            <div>
+              <div class="soil-chips" id="soil-chips">
+                <button type="button" class="chip active" data-soil="all">Todos</button>
+                <button type="button" class="chip" data-soil="urbano">Urbano</button>
+                <button type="button" class="chip" data-soil="expansion">Expansión</button>
+                <button type="button" class="chip" data-soil="campestre">Campestre</button>
+                <button type="button" class="chip" data-soil="rural">Rural</button>
+                <button type="button" class="chip" data-soil="comercial">Comercial</button>
+              </div>
+            </div>
+
+            <!-- Toggles jurídicos y financiación -->
+            <div class="toggle-checks">
+              <label class="check-label">
+                <input type="checkbox" id="filter-low-risk">
+                Solo riesgo jurídico bajo
+              </label>
+              <label class="check-label">
+                <input type="checkbox" id="filter-financing">
+                Con financiación directa
+              </label>
+              <button type="button" class="btn-ghost btn-sm" id="btn-reset-filters" style="margin-left:auto;padding:2px 6px;font-size:11.5px;">
+                Limpiar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="sidebar-toolbar">
+          <div class="results-count" id="results-count"><span>0</span> terrenos</div>
+          <label style="display:flex;align-items:center;gap:6px;">
+            <span style="color:var(--ink-muted);font-size:11.5px;">Orden:</span>
+            <select class="sort-select" id="filter-sort" aria-label="Ordenar resultados">
+              <option value="score">Mejor oportunidad</option>
+              <option value="price_asc">Menor precio total</option>
+              <option value="m2_asc">Menor precio / m²</option>
+              <option value="area_desc">Mayor área (m²)</option>
+              <option value="time_asc">Más cerca de Barranquilla</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="lots-list" id="lots-list" role="list"></div>
+      </aside>
+
+      <section class="map-stage" aria-label="Mapa interactivo del Atlántico">
+        <div class="map-overlay-top">
+          <div class="map-control-group" aria-label="Enfoque rápido por corredor">
+            <button type="button" class="map-pill active" data-focus="all">Todo el Atlántico</button>
+            <button type="button" class="map-pill" data-focus="barranquilla">Barranquilla</button>
+            <button type="button" class="map-pill" data-focus="via-al-mar">Vía al Mar</button>
+            <button type="button" class="map-pill" data-focus="oriental">Corredor Oriental</button>
+          </div>
+          <div class="map-control-group">
+            <button type="button" class="map-pill active" id="btn-toggle-zones" title="Mostrar círculos de valorización y precio promedio/m²">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>
+              Zonas de Valorización
+            </button>
+            <button type="button" class="map-pill" id="btn-toggle-basemap" title="Alternar estilo de mapa base">
+              Mapa: Relieve
+            </button>
+          </div>
+        </div>
+
+        <div class="pick-mode-banner" id="pick-mode-banner">
+          <span>Haz clic en el mapa para fijar las coordenadas de tu nuevo lote</span>
+          <button type="button" class="btn btn-sm" id="btn-cancel-pick" style="padding:3px 9px;">Cancelar</button>
+        </div>
+
+        <div id="map-canvas"></div>
+
+        <div class="map-legend" aria-label="Leyenda de tipos de suelo">
+          <span class="legend-item"><span class="legend-dot" style="background:#13262F;"></span>Urbano</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#C4552D;"></span>Expansión</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#1B7A5E;"></span>Campestre</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#7D6B38;"></span>Rural</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#2A6373;"></span>Comercial</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+         VISTA 2: ZONAS Y CORREDORES DEL ATLÁNTICO
+         ================================================================ -->
+    <section class="view-panel" id="view-zonas">
+      <div class="page-container">
+        <div class="page-header">
+          <div>
+            <div class="page-eyebrow">Inteligencia Territorial · Atlántico</div>
+            <h2 class="page-title">Zonas y Corredores de Valorización</h2>
+            <p class="page-lead">
+              Compara precio por metro cuadrado (mínimo, promedio y máximo), valorización anual estimada, operadores de servicios públicos y riesgos específicos antes de elegir dónde comprar terreno.
+            </p>
+          </div>
+          <div class="mono" id="zones-summary-stat" style="font-size:12.5px;color:var(--ink-secondary);"></div>
+        </div>
+
+        <div class="corridor-filters" id="corridor-filters">
+          <button type="button" class="chip active" data-corridor="all">Todas las zonas</button>
+          <button type="button" class="chip" data-corridor="metropolitana">Área Metropolitana</button>
+          <button type="button" class="chip" data-corridor="via-al-mar">Vía al Mar / Costa</button>
+          <button type="button" class="chip" data-corridor="oriental">Vía Oriental</button>
+          <button type="button" class="chip" data-corridor="centro">Centro y Occidente</button>
+        </div>
+
+        <div class="zones-grid" id="zones-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         VISTA 3: SIMULADOR TERRENO HOY VS. APARTAMENTO EN 5 AÑOS
+         ================================================================ -->
+    <section class="view-panel" id="view-simulador">
+      <div class="page-container">
+        <div class="page-header">
+          <div>
+            <div class="page-eyebrow">Análisis Patrimonial · Colombia</div>
+            <h2 class="page-title">Terreno Hoy vs. Ahorrar para Apartamento</h2>
+            <p class="page-lead">
+              Compara poner tu dinero a trabajar desde hoy en un terreno con valorización y construcción progresiva por etapas frente a ahorrar durante años solo para completar el 30% de cuota inicial de un apartamento.
+            </p>
+          </div>
+          <div id="sim-preloaded-banner" style="display:none;"></div>
+        </div>
+
+        <div class="sim-presets" id="sim-presets"></div>
+
+        <div class="sim-layout">
+          <!-- Controles -->
+          <div class="sim-panel">
+            <div class="sim-group-title">Tu punto de partida</div>
+            <div class="sim-fields">
+              <div class="field">
+                <label for="sim-initial-savings">
+                  <span>Ahorro inicial disponible</span>
+                  <span class="mono" id="lbl-initial-savings">$25M</span>
+                </label>
+                <input id="sim-initial-savings" type="range" min="5" max="150" step="5" value="25">
+              </div>
+              <div class="field">
+                <label for="sim-monthly-savings">
+                  <span>Capacidad de ahorro / cuota mensual</span>
+                  <span class="mono" id="lbl-monthly-savings">$1,8M / mes</span>
+                </label>
+                <input id="sim-monthly-savings" type="range" min="600000" max="6000000" step="100000" value="1800000">
+              </div>
+            </div>
+
+            <div class="sim-group-title">Camino A · Terreno + Obra Progresiva</div>
+            <div class="sim-fields">
+              <div class="field">
+                <label for="sim-lot-price">
+                  <span>Precio del terreno</span>
+                  <span class="mono" id="lbl-lot-price">$75M</span>
+                </label>
+                <input id="sim-lot-price" type="range" min="20" max="350" step="5" value="75">
+              </div>
+              <div class="filter-grid-2">
+                <div class="field">
+                  <label for="sim-lot-area">Área lote (m²)</label>
+                  <input class="input mono" id="sim-lot-area" type="number" min="50" max="20000" step="10" value="300">
+                </div>
+                <div class="field">
+                  <label for="sim-lot-appreciation">Valorización/año (%)</label>
+                  <input class="input mono" id="sim-lot-appreciation" type="number" min="2" max="25" step="0.5" value="10">
+                </div>
+              </div>
+              <div class="filter-grid-2">
+                <div class="field">
+                  <label for="sim-lot-finance-years">Plazo financiación lote</label>
+                  <select class="select" id="sim-lot-finance-years">
+                    <option value="0">De contado</option>
+                    <option value="2">2 años (24 cuotas)</option>
+                    <option value="3" selected>3 años (36 cuotas)</option>
+                    <option value="4">4 años (48 cuotas)</option>
+                    <option value="5">5 años (60 cuotas)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="sim-lot-rate">Tasa lote EA (%)</label>
+                  <input class="input mono" id="sim-lot-rate" type="number" min="0" max="28" step="0.5" value="14">
+                </div>
+              </div>
+              <div class="filter-grid-2">
+                <div class="field">
+                  <label for="sim-build-area">Área a construir (m²)</label>
+                  <input class="input mono" id="sim-build-area" type="number" min="0" max="300" step="5" value="75">
+                </div>
+                <div class="field">
+                  <label for="sim-build-cost">Costo obra / m² (M)</label>
+                  <select class="select" id="sim-build-cost">
+                    <option value="1650000">Obra gris ($1,65M/m²)</option>
+                    <option value="2200000" selected>Progresiva media ($2,2M/m²)</option>
+                    <option value="2800000">Terminada ($2,8M/m²)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="sim-group-title">Camino B · Apartamento en Barranquilla</div>
+            <div class="sim-fields">
+              <div class="field">
+                <label for="sim-apt-price">
+                  <span>Precio apartamento objetivo</span>
+                  <span class="mono" id="lbl-apt-price">$220M</span>
+                </label>
+                <input id="sim-apt-price" type="range" min="150" max="550" step="10" value="220">
+              </div>
+              <div class="filter-grid-2">
+                <div class="field">
+                  <label for="sim-apt-down-pct">Cuota inicial (%)</label>
+                  <input class="input mono" id="sim-apt-down-pct" type="number" min="10" max="50" step="5" value="30">
+                </div>
+                <div class="field">
+                  <label for="sim-apt-rate">Tasa hipoteca EA (%)</label>
+                  <input class="input mono" id="sim-apt-rate" type="number" min="6" max="20" step="0.5" value="11.5">
+                </div>
+              </div>
+              <div class="filter-grid-2">
+                <div class="field">
+                  <label for="sim-apt-appreciation">Valorización apto (%)</label>
+                  <input class="input mono" id="sim-apt-appreciation" type="number" min="2" max="15" step="0.5" value="6.5">
+                </div>
+                <div class="field">
+                  <label for="sim-savings-yield">Rendimiento CDT/ahorro (%)</label>
+                  <input class="input mono" id="sim-savings-yield" type="number" min="0" max="15" step="0.5" value="8.5">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Resultados y Gráfico SVG -->
+          <div>
+            <div class="sim-kpi-grid" id="sim-kpis"></div>
+
+            <div class="chart-card">
+              <div class="chart-header">
+                <div>
+                  <h3 style="font-size:1.15rem;">Patrimonio Neto y Hitos a 10 Años</h3>
+                  <div style="font-size:12px;color:var(--ink-muted);">Pasa el cursor o haz clic en cualquier año para ver el desglose en COP</div>
+                </div>
+                <div class="chart-legend">
+                  <span class="legend-item" style="color:var(--accent-emerald);">
+                    <span class="legend-dot" style="background:var(--accent-emerald);"></span>
+                    Camino A: Terreno + Obra
+                  </span>
+                  <span class="legend-item" style="color:var(--accent-terracotta);">
+                    <span class="legend-dot" style="background:var(--accent-terracotta);"></span>
+                    Camino B: Ahorro + Apartamento
+                  </span>
+                </div>
+              </div>
+              <div class="chart-svg-wrap" id="sim-chart-container"></div>
+              <div class="chart-tooltip" id="sim-year-detail"></div>
+            </div>
+
+            <div class="verdict-box" id="sim-verdict"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         VISTA 4: GUÍA LEGAL Y DEBIDA DILIGENCIA
+         ================================================================ -->
+    <section class="view-panel" id="view-legal">
+      <div class="page-container">
+        <div class="page-header">
+          <div>
+            <div class="page-eyebrow">Debida Diligencia Inmobiliaria · Colombia</div>
+            <h2 class="page-title">Guía Legal y Verificación de Terrenos</h2>
+            <p class="page-lead">
+              Nunca entregues dinero por un lote sin validar su historia jurídica, uso de suelo y factibilidad real de servicios. Lleva el control de verificación por cada terreno que estés evaluando.
+            </p>
+          </div>
+          <div class="field" style="min-width:260px;">
+            <label for="checklist-lot-select">Evaluando el lote:</label>
+            <select class="select" id="checklist-lot-select"></select>
+          </div>
+        </div>
+
+        <div class="legal-layout">
+          <div>
+            <div class="progress-banner">
+              <div style="flex:1;min-width:220px;">
+                <div style="display:flex;justify-content:space-between;align-items:baseline;">
+                  <strong id="checklist-progress-title">Progreso de verificación</strong>
+                  <span class="mono" id="checklist-progress-pct" style="font-weight:700;color:var(--accent-emerald);">0%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" id="checklist-progress-bar" style="width:0%;"></div>
+                </div>
+              </div>
+              <button type="button" class="btn btn-sm" id="btn-reset-checklist">Reiniciar este lote</button>
+            </div>
+
+            <div class="checklist-list" id="checklist-list"></div>
+          </div>
+
+          <!-- Detector de Alertas Rojas -->
+          <aside class="redflag-panel" aria-label="Detector de alertas rojas legales">
+            <div>
+              <div class="page-eyebrow" style="color:var(--accent-crimson);">Escudo del comprador</div>
+              <h3 style="font-size:1.2rem;margin-bottom:6px;">Detector de Alertas Rojas</h3>
+              <p style="font-size:12.5px;color:var(--ink-secondary);margin:0;">
+                Pega el texto de un anuncio o mensaje de WhatsApp del vendedor para detectar términos riesgosos en Colombia.
+              </p>
+            </div>
+
+            <div class="field">
+              <label for="redflag-input">Texto del anuncio o mensaje</label>
+              <textarea class="textarea" id="redflag-input" placeholder="Ej. Vendo lote económico en Tubará con carta venta y sana posesión, derechos herenciales en trámite..."></textarea>
+            </div>
+
+            <div id="redflag-results"></div>
+
+            <div style="display:flex;flex-direction:column;gap:10px;padding-top:8px;border-top:1px solid var(--border-subtle);">
+              <div class="section-label" style="margin-bottom:0;">Las 4 trampas más comunes en Atlántico</div>
+              <div class="trap-card">
+                <strong>Falsa tradición:</strong> Aparece en el Certificado de Tradición y Libertad (columna 6ª). Quien vende no tiene dominio pleno sino derechos incompletos, mejoras o sucesión sin liquidar.
+              </div>
+              <div class="trap-card">
+                <strong>Carta-venta o documento privado:</strong> En Colombia la propiedad inmueble <em>solo</em> se transfiere con escritura pública registrada en la ORIP. Una carta-venta autenticada en notaría NO te hace dueño.
+              </div>
+              <div class="trap-card">
+                <strong>Derechos de posesión / "sana posesión":</strong> No da matrícula inmobiliaria propia, no es hipotecable y expone al comprador a procesos de restitución o reclamos de herederos.
+              </div>
+              <div class="trap-card">
+                <strong>Proindiviso / sin desenglobe:</strong> Compras un porcentaje de un lote gigante sin licencia de subdivisión ni matrícula individual. Exige licencia de parcelación vigente y folio de matrícula independiente.
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         VISTA 5: MIS LOTES GUARDADOS / AGREGAR TERRENO
+         ================================================================ -->
+    <section class="view-panel" id="view-saved">
+      <div class="page-container">
+        <div class="page-header">
+          <div>
+            <div class="page-eyebrow">Tu Cuaderno de Campo</div>
+            <h2 class="page-title">Mis Guardados y Terrenos Registrados</h2>
+            <p class="page-lead">
+              Guarda favoritos, registra notas de visitas en terreno, añade anuncios nuevos que encuentres en portales o en la calle y exporta tu lista en JSON o CSV.
+            </p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button type="button" class="btn btn-sm" id="btn-export-json">Exportar JSON</button>
+            <button type="button" class="btn btn-sm" id="btn-export-csv">Exportar CSV</button>
+            <label class="btn btn-sm" style="cursor:pointer;">
+              Importar JSON / CSV
+              <input type="file" id="input-import-file" accept=".json,.csv" class="sr-only">
+            </label>
+          </div>
+        </div>
+
+        <div class="saved-layout">
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+              <h3 style="font-size:1.15rem;">Favoritos y lotes propios</h3>
+              <span class="mono" id="saved-summary-label" style="font-size:12px;color:var(--ink-muted);"></span>
+            </div>
+            <div class="saved-grid" id="saved-lots-grid"></div>
+          </div>
+
+          <!-- Formulario para agregar un nuevo terreno -->
+          <div class="sim-panel">
+            <h3 style="font-size:1.15rem;margin-bottom:4px;">Registrar un nuevo terreno</h3>
+            <p style="font-size:12.5px;color:var(--ink-secondary);margin:0 0 14px;">
+              Se guarda localmente en tu navegador y aparece de inmediato en el mapa y en el simulador.
+            </p>
+
+            <form id="add-lot-form" class="sim-fields">
+              <div class="field">
+                <label for="new-titulo">Nombre o título del lote *</label>
+                <input class="input" id="new-titulo" required placeholder="Ej. Lote esquinero cerca a Vía al Mar Km 25">
+              </div>
+
+              <div class="filter-grid-2">
+                <div class="field">
+                  <label for="new-municipio">Municipio *</label>
+                  <select class="select" id="new-municipio" required></select>
+                </div>
+                <div class="field">
+                  <label for="new-sector">Sector / Vereda</label>
+                  <input class="input" id="new-sector" placeholder="Ej. Salgar / Bajo Ostión">
+                </div>
+              </div>
+
+              <div class="filter-grid-2">
+                <div class="field">
+                  <label for="new-precio">Precio total (COP) *</label>
+                  <input class="input mono" id="new-precio" type="number" min="5000000" step="1000000" required placeholder="85000000">
+                </div>
+                <div class="field">
+                  <label for="new-area">Área (m²) *</label>
+                  <input class="input mono" id="new-area" type="number" min="20" step="1" required placeholder="400">
+                </div>
+              </div>
+
+              <div class="filter-grid-2">
+                <div class="field">
+                  <label for="new-tipo-suelo">Tipo de suelo</label>
+                  <select class="select" id="new-tipo-suelo">
+                    <option value="campestre">Campestre</option>
+                    <option value="urbano">Urbano</option>
+                    <option value="expansion">Expansión</option>
+                    <option value="rural">Rural</option>
+                    <option value="comercial">Comercial</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="new-estado-juridico">Estado jurídico</label>
+                  <select class="select" id="new-estado-juridico">
+                    <option value="escritura_publica">Escritura pública</option>
+                    <option value="matricula_independiente">Matrícula independiente</option>
+                    <option value="desenglobe_en_tramite">Desenglobe en trámite</option>
+                    <option value="verificar" selected>Por verificar</option>
+                    <option value="derecho_posesion">Derecho de posesión</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="filter-grid-2">
+                <div class="field">
+                  <label for="new-lat">Latitud</label>
+                  <input class="input mono" id="new-lat" type="number" step="0.0001" placeholder="10.9000">
+                </div>
+                <div class="field">
+                  <label for="new-lng">Longitud</label>
+                  <input class="input mono" id="new-lng" type="number" step="0.0001" placeholder="-74.9200">
+                </div>
+              </div>
+
+              <button type="button" class="btn btn-sm" id="btn-pick-on-map" style="width:100%;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Seleccionar punto exacto en el mapa
+              </button>
+
+              <div class="field">
+                <label for="new-url">Enlace del anuncio o contacto (opcional)</label>
+                <input class="input" id="new-url" type="url" placeholder="https://www.fincaraiz.com.co/...">
+              </div>
+
+              <div class="field">
+                <label for="new-notas">Notas de visita / contacto</label>
+                <textarea class="textarea" id="new-notas" placeholder="Teléfono del vendedor, estado de la vía, disponibilidad de agua Triple A..."></textarea>
+              </div>
+
+              <label class="check-label">
+                <input type="checkbox" id="new-financiacion">
+                Ofrece financiación directa
+              </label>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;">
+                Guardar terreno en mi mapa
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================================================================
+       DRAWER DE FICHA COMPLETA DE LOTE
+       ================================================================ -->
+  <div class="drawer-backdrop" id="detail-drawer-backdrop" aria-hidden="true">
+    <div class="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-lot-title">
+      <div class="drawer-header">
+        <div>
+          <div class="lot-location" id="drawer-lot-location"></div>
+          <h2 id="drawer-lot-title" style="font-size:1.3rem;margin-top:3px;"></h2>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;" id="drawer-lot-badges"></div>
+        </div>
+        <button type="button" class="btn btn-icon btn-ghost" id="btn-close-drawer" aria-label="Cerrar ficha">
+          ✕
+        </button>
+      </div>
+      <div class="drawer-body" id="drawer-body"></div>
+      <div class="drawer-footer" id="drawer-footer"></div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+       BANDEJA FLOTANTE DE COMPARACIÓN (HASTA 3 LOTES)
+       ================================================================ -->
+  <div class="compare-tray" id="compare-tray" aria-live="polite">
+    <span id="compare-tray-label" style="font-size:13px;font-weight:600;">0 lotes para comparar</span>
+    <button type="button" class="btn btn-primary btn-sm" id="btn-open-compare">Comparar lado a lado</button>
+    <button type="button" class="btn-ghost btn-sm" id="btn-clear-compare" style="color:#E2E8F0;">Limpiar</button>
+  </div>
+
+  <!-- ================================================================
+       MODAL DE COMPARACIÓN LADO A LADO
+       ================================================================ -->
+  <div class="modal-backdrop" id="compare-modal-backdrop" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+      <div class="modal-header">
+        <h2 id="compare-modal-title" style="font-size:1.25rem;">Comparador de Terrenos</h2>
+        <button type="button" class="btn btn-icon btn-ghost" id="btn-close-compare" aria-label="Cerrar comparador">✕</button>
+      </div>
+      <div class="modal-body" id="compare-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+       MODAL BUSCADOR MULTI-FUENTE EN VIVO
+       ================================================================ -->
+  <div class="modal-backdrop" id="portals-modal-backdrop" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="portals-modal-title">
+      <div class="modal-header">
+        <div>
+          <h2 id="portals-modal-title" style="font-size:1.25rem;">Buscador Multi-Fuente en Vivo</h2>
+          <div style="font-size:12.5px;color:var(--ink-secondary);margin-top:2px;">Abre búsquedas reales de terrenos en los principales portales de Colombia</div>
+        </div>
+        <button type="button" class="btn btn-icon btn-ghost" id="btn-close-portals" aria-label="Cerrar buscador">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="filter-grid-2" style="margin-bottom:14px;">
+          <div class="field">
+            <label for="portal-zone-select">Municipio / Zona del Atlántico</label>
+            <select class="select" id="portal-zone-select"></select>
+          </div>
+          <div class="field">
+            <label for="portal-budget-select">Presupuesto de referencia</label>
+            <select class="select" id="portal-budget-select">
+              <option value="0">Cualquier presupuesto</option>
+              <option value="65000000">Hasta $65 millones</option>
+              <option value="120000000">Hasta $120 millones</option>
+              <option value="200000000">Hasta $200 millones</option>
+              <option value="350000000">Hasta $350 millones</option>
+            </select>
+          </div>
+        </div>
+        <div id="portals-modal-info" style="font-size:12.5px;color:var(--ink-secondary);margin-bottom:10px;"></div>
+        <div class="portals-grid" id="portals-links-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast de confirmación -->
+  <div class="toast" id="app-toast" role="status" aria-live="polite"></div>
+
+  <!-- Módulos JS (también empaquetados inline por scripts/build_bundle.py) -->
+  <script src="./js/map.js"></script>
+  <script src="./js/simulator.js"></script>
+  <script src="./js/checklist.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,655 @@
+{
+  "metadata": {
+    "updated_at": "2026-12-23",
+    "region": "Atlántico, Colombia",
+    "moneda": "COP",
+    "fuentes_referencia": [
+      "FincaRaíz, Metrocuadrado, Mercado Libre, Properati y Ciencuadras (muestreo de mercado 2025-2026)",
+      "DANE — Índice de Precios de la Vivienda Nueva (IPVN) Barranquilla AM III Trim. 2026 (+10,26% anual)",
+      "Triple A S.A. E.S.P. (cobertura Barranquilla y 14 municipios del Atlántico), Aguas de Malambo (Grupo EPM), Air-e S.A. E.S.P. y Gases del Caribe S.A. E.S.P.",
+      "Corporación Autónoma Regional del Atlántico (C.R.A.) — Mapas de susceptibilidad de amenazas y rondas hídricas"
+    ]
+  },
+  "zonas": [
+    {
+      "id": "barranquilla-norte-riomar",
+      "nombre": "Barranquilla Norte / Riomar / Buenavista",
+      "municipio": "Barranquilla",
+      "corredor": "Norte / Riomar / Vía 40 - Carrera 51B",
+      "lat": 11.0119,
+      "lng": -74.8253,
+      "radio_m": 3800,
+      "precio_m2_min": 1800000,
+      "precio_m2_promedio": 3200000,
+      "precio_m2_max": 6500000,
+      "valorizacion_anual_pct": 10.5,
+      "tiempo_baq_min": 5,
+      "perfil": "Zona urbana consolidada premium de alta liquidez y edificabilidad",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P.",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe S.A. E.S.P."
+      },
+      "ventajas": [
+        "Cobertura total de acueducto, alcantarillado, energía, gas natural y fibra óptica",
+        "Altísima liquidez de reventa y fuerte demanda residencial, médica y comercial (Alto Prado, Villa Santos, Buenavista, Riomar)",
+        "Cercanía inmediata a centros comerciales, clínicas de alta complejidad, colegios y Malecón del Río",
+        "Norma POT en varios polígonos permite multifamiliar, uso mixto o desarrollo en altura"
+      ],
+      "riesgos": [
+        "Precio por m² muy elevado que exige alto capital inicial o sociedad de inversión",
+        "Restricciones patrimoniales en sectores de conservación (ej. El Prado) y controles estrictos de norma urbanística y parqueaderos",
+        "Riesgo puntual de arroyos urbanos no canalizados en calles secundarias durante aguaceros intensos",
+        "Impuesto predial y estratificación (estratos 5 y 6) con altos costos fijos de tenencia"
+      ],
+      "ideal_para": "Inversionistas con capital alto, desarrollo inmobiliario en altura, vivienda familiar consolidada o englobes comerciales.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/barranquilla/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/barranquilla/riomar/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/inmuebles/terrenos-y-lotes/venta/atlantico/barranquilla/",
+        "properati": "https://www.properati.com.co/s/barranquilla-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/barranquilla/lote"
+      }
+    },
+    {
+      "id": "barranquilla-juan-mina-circunvalar",
+      "nombre": "Barranquilla Circunvalar / Suroccidente / Juan Mina",
+      "municipio": "Barranquilla",
+      "corredor": "Avenida Circunvalar / Vía Juan Mina / Circunvalar de la Prosperidad",
+      "lat": 10.9585,
+      "lng": -74.8892,
+      "radio_m": 5000,
+      "precio_m2_min": 140000,
+      "precio_m2_promedio": 380000,
+      "precio_m2_max": 950000,
+      "valorizacion_anual_pct": 11.0,
+      "tiempo_baq_min": 15,
+      "perfil": "Expansión urbana, vivienda progresiva y corredor logístico-industrial",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P.",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe S.A. E.S.P."
+      },
+      "ventajas": [
+        "Acceso directo a la Avenida Circunvalar, Circunvalar de la Prosperidad y cercanía a macroproyectos como Alameda del Río",
+        "Suelo de expansión urbana dentro de jurisdicción de Barranquilla a una fracción del precio del norte",
+        "Fuerte tracción industrial y logística (parques empresariales y bodegas en Juan Mina y La Cordialidad)",
+        "Excelente relación precio/potencial de valorización a mediano plazo (3 a 7 años)"
+      ],
+      "riesgos": [
+        "Zonas en transición que requieren verificar si el lote está en suelo urbano, expansión (plan parcial requerido) o rural",
+        "Arroyos y drenajes naturales en suroccidente y sectores periféricos de Juan Mina",
+        "Posibles suelos arcillosos expansivos que encarecen cimentación y requieren estudio geotécnico",
+        "Presencia de predios de mayor extensión con sucesiones ilíquidas o falta de redes secundarias hasta el frente del lote"
+      ],
+      "ideal_para": "Compradores de primer lote dentro de Barranquilla, proyectos mixtos/bodegas y estrategias de engorde de tierra en zona de expansión.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/juan-mina/barranquilla",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/barranquilla/juan-mina/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/inmuebles/terrenos-y-lotes/venta/atlantico/barranquilla/",
+        "properati": "https://www.properati.com.co/s/barranquilla-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/barranquilla/sur-occidente/atlantico/lote"
+      }
+    },
+    {
+      "id": "puerto-colombia",
+      "nombre": "Puerto Colombia / Corredor Universitario / Salgar / Sabanilla",
+      "municipio": "Puerto Colombia",
+      "corredor": "Vía al Mar / Corredor Universitario (Cra 51B)",
+      "lat": 10.9878,
+      "lng": -74.9547,
+      "radio_m": 5000,
+      "precio_m2_min": 420000,
+      "precio_m2_promedio": 1050000,
+      "precio_m2_max": 2600000,
+      "valorizacion_anual_pct": 12.0,
+      "tiempo_baq_min": 20,
+      "perfil": "Alta valorización residencial, universitaria y costera",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P.",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe S.A. E.S.P."
+      },
+      "ventajas": [
+        "Principal eje de crecimiento residencial de estrato 4 a 6 del Atlántico (Villa Campestre, Lagos de Caujaral, Sabanilla, Salgar, Pradomar)",
+        "Cercanía inmediata a universidades (Uninorte, Uniatlántico, UAC), colegios bilingües y clínicas",
+        "Catastro actualizado por el Área Metropolitana de Barranquilla (AMB) y alto atractivo turístico en playas y muelle renovado",
+        "Alta liquidez en reventa tanto para vivienda habitual como segunda residencia"
+      ],
+      "riesgos": [
+        "Disputas y delimitaciones prediales históricas en linderos con Barranquilla y franjas de baja mar / DIMAR",
+        "Erosión costera, brisa salina intensa (encarece mantenimiento) y rondas de protección de la Ciénaga de Mallorquín",
+        "Congestión vial en horas pico en la Carrera 51B y Vía al Mar",
+        "Costos de administración elevados en condominios cerrados y precios ya maduros en Villa Campestre/Caujaral"
+      ],
+      "ideal_para": "Familias que trabajan en el norte de Barranquilla y buscan construir casa propia o invertir en el corredor de mayor valorización.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/puerto-colombia/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/puerto-colombia/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/terrenos-y-lotes-venta-atlantico-puerto-colombia",
+        "properati": "https://www.properati.com.co/s/puerto-colombia-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/puerto-colombia/otros/lote"
+      }
+    },
+    {
+      "id": "tubara",
+      "nombre": "Tubará / Vía al Mar (El Morro / Puerto Velero / Caño Dulce)",
+      "municipio": "Tubará",
+      "corredor": "Autopista Vía al Mar (Barranquilla - Cartagena)",
+      "lat": 10.8756,
+      "lng": -74.9786,
+      "radio_m": 6000,
+      "precio_m2_min": 85000,
+      "precio_m2_promedio": 320000,
+      "precio_m2_max": 950000,
+      "valorizacion_anual_pct": 11.5,
+      "tiempo_baq_min": 30,
+      "perfil": "Vivienda campestre, vista al mar y turismo náutico/ecológico",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P. / Acueducto Regional Costero (en expansión hacia zona rural)",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe (cabecera urbana) / GLP en parcelaciones rurales"
+      },
+      "ventajas": [
+        "Acceso por doble calzada Vía al Mar a solo 25-35 minutos de Barranquilla",
+        "Paisaje privilegiado de colinas con vista al mar Caribe, cercanía a Puerto Velero, Caño Dulce y Playa Mendoza",
+        "Oferta variada de condominios campestres (ej. Velamar, Jwaeirruku, El Santuario) y lotes amplios de 300 a 1.000 m²",
+        "Impulso en infraestructura hídrica por el Acueducto Regional del Norte de la Gobernación del Atlántico"
+      ],
+      "riesgos": [
+        "Disponibilidad real de agua potable irregular en parcelaciones rurales alejadas de la red principal (uso frecuente de carrotanque o reservorios)",
+        "Presencia de parcelaciones informales sin licencia urbanística de parcelación ni desenglobe individual",
+        "Topografía quebrada con pendientes pronunciadas que elevan costos de muros de contención y riesgos de remoción en masa",
+        "Verificación estricta de falsa tradición, predios colectivos o áreas de reserva ambiental y bosque seco tropical (CRA)"
+      ],
+      "ideal_para": "Compradores que quieren lote amplio cerca al mar para casa campestre, segunda vivienda o inversión turística (Airbnb/estancias cortas).",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/tubara/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/tubara/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/inmuebles/terrenos-y-lotes/venta/atlantico/tubara/",
+        "properati": "https://www.properati.com.co/s/tubara-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/tubara/lote"
+      }
+    },
+    {
+      "id": "juan-de-acosta",
+      "nombre": "Juan de Acosta / Santa Verónica / Salinas del Rey",
+      "municipio": "Juan de Acosta",
+      "corredor": "Autopista Vía al Mar / Franja Costera",
+      "lat": 10.8289,
+      "lng": -75.0358,
+      "radio_m": 5500,
+      "precio_m2_min": 75000,
+      "precio_m2_promedio": 240000,
+      "precio_m2_max": 680000,
+      "valorizacion_anual_pct": 10.8,
+      "tiempo_baq_min": 40,
+      "perfil": "Polo turístico emergente, deportes náuticos (kitesurf) y vivienda vacacional",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P. / Acueducto Regional del Norte (verificar cobertura puntual en playa)",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe (cabecera y Santa Verónica) / GLP en sectores rurales"
+      },
+      "ventajas": [
+        "Destino internacional de kitesurf y deportes náuticos (Salinas del Rey y Santa Verónica) con fuerte dinamismo de renta corta",
+        "Precios por m² significativamente más accesibles que Puerto Colombia con cercanía directa a la playa",
+        "Conectividad rápida por la doble calzada Vía al Mar entre Barranquilla y Cartagena",
+        "Lotes de 300 a 1.000 m² con potencial de valorización impulsado por inversión turística departamental"
+      ],
+      "riesgos": [
+        "Altísimo riesgo de falsa tradición, cartas de venta o invasiones de franja de baja mar (bienes de uso público DIMAR) cerca de la playa",
+        "Continuidad del servicio de acueducto y ausencia de alcantarillado en varios sectores de Santa Verónica y Salinas del Rey",
+        "Erosión costera y salinidad extrema que exige materiales resistentes a corrosión",
+        "Peajes en la Vía al Mar aumentan el costo del desplazamiento diario hacia Barranquilla"
+      ],
+      "ideal_para": "Inversionistas en turismo/glamping, vivienda vacacional y compradores con presupuesto medio que priorizan cercanía al mar.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/juan-de-acosta/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lote/venta/juan-de-acosta/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/terrenos-lotes-venta/terrenos-en-juan-de-acosta-atlantico/",
+        "properati": "https://www.properati.com.co/s/juan-de-acosta-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/juan-de-acosta/santa-veronica"
+      }
+    },
+    {
+      "id": "galapa",
+      "nombre": "Galapa (Vía La Cordialidad / Circunvalar de la Prosperidad)",
+      "municipio": "Galapa",
+      "corredor": "Carretera La Cordialidad / Circunvalar de la Prosperidad",
+      "lat": 10.8975,
+      "lng": -74.8858,
+      "radio_m": 4500,
+      "precio_m2_min": 65000,
+      "precio_m2_promedio": 185000,
+      "precio_m2_max": 520000,
+      "valorizacion_anual_pct": 10.5,
+      "tiempo_baq_min": 25,
+      "perfil": "Expansión metropolitana, vivienda asequible y polo industrial-logístico",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P.",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe S.A. E.S.P."
+      },
+      "ventajas": [
+        "Hace parte del Área Metropolitana de Barranquilla con catastro multipropósito actualizado por la AMB",
+        "Conectado a la Circunvalar de la Prosperidad y sede de parques industriales como Zona Franca ZOFIA",
+        "Lotes urbanos y de expansión a precios muy competitivos (desde $65.000/m² en macro-lotes y $150.000-$300.000/m² urbanizados)",
+        "Cobertura consolidada de Triple A y Gases del Caribe en el casco urbano y proyectos formales"
+      ],
+      "riesgos": [
+        "Verificar compatibilidad de uso de suelo en el PBOT: convivencia entre polígonos industriales, zonas residenciales VIS y suelo rural",
+        "Sectores con sucesiones pendientes y ventas informales en periferias de La Cordialidad",
+        "Tráfico pesado constante sobre La Cordialidad y presencia de peaje en la Circunvalar de la Prosperidad",
+        "Riesgos de escorrentía y arroyos menores en zonas bajas sin drenaje pluvial"
+      ],
+      "ideal_para": "Primer lote económico cerca de Barranquilla para construir vivienda familiar o proyectos de bodega/taller en zona metropolitana.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/galapa/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/galapa/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/inmuebles/venta-lotes-galapa-atlantico",
+        "properati": "https://www.properati.com.co/s/galapa-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/atlantico/lote"
+      }
+    },
+    {
+      "id": "soledad",
+      "nombre": "Soledad (Murillo / Circunvalar / Aeropuerto)",
+      "municipio": "Soledad",
+      "corredor": "Calle 30 / Avenida Murillo / Circunvalar",
+      "lat": 10.9184,
+      "lng": -74.7646,
+      "radio_m": 4200,
+      "precio_m2_min": 220000,
+      "precio_m2_promedio": 480000,
+      "precio_m2_max": 1200000,
+      "valorizacion_anual_pct": 8.2,
+      "tiempo_baq_min": 15,
+      "perfil": "Alta densidad urbana, comercio masivo y conurbación directa con Barranquilla",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P.",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe S.A. E.S.P."
+      },
+      "ventajas": [
+        "Conurbación total con Barranquilla, acceso a Transmetro, Aeropuerto Ernesto Cortissoz y grandes centros comerciales",
+        "Fuerte demanda permanente de arriendo residencial y comercio barrial/mayorista",
+        "Disponibilidad de los tres servicios públicos básicos en la gran mayoría del casco urbano",
+        "Excelente opción para lotes medianeros con potencial de vivienda multifamiliar (apartamentos para renta)"
+      ],
+      "riesgos": [
+        "Arroyos peligrosos e inundaciones recurrentes en múltiples barrios y sectores cercanos a caños del río Magdalena",
+        "Alta presencia de predios con falsa tradición, posesión sin escritura o desactualización catastral en barrios de desarrollo progresivo",
+        "Congestión vehicular crónica en Calle 30 y Avenida Murillo",
+        "Zonas con afectaciones por cono de aproximación aeronáutica (restricciones de altura cerca del aeropuerto)"
+      ],
+      "ideal_para": "Constructores de vivienda para renta (apartaestudios/locales), comercio y familias que necesitan cercanía inmediata a Barranquilla.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/soledad/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/soledad/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/inmuebles/terrenos-y-lotes/venta/atlantico/soledad/",
+        "properati": "https://www.properati.com.co/s/soledad-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/soledad/lote"
+      }
+    },
+    {
+      "id": "malambo",
+      "nombre": "Malambo (Vía Oriental / Caracolí / PIMSA)",
+      "municipio": "Malambo",
+      "corredor": "Carretera Oriental (Ruta 25) / Circunvalar de la Prosperidad",
+      "lat": 10.8595,
+      "lng": -74.7739,
+      "radio_m": 4500,
+      "precio_m2_min": 80000,
+      "precio_m2_promedio": 210000,
+      "precio_m2_max": 480000,
+      "valorizacion_anual_pct": 9.0,
+      "tiempo_baq_min": 25,
+      "perfil": "Corredor industrial consolidado, vivienda metropolitana y logística aeroportuaria",
+      "servicios_operadores": {
+        "agua": "Aguas de Malambo S.A. E.S.P. (Grupo EPM) / Triple A en sectores puntuales",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe S.A. E.S.P."
+      },
+      "ventajas": [
+        "A 10-15 minutos del Aeropuerto Ernesto Cortissoz y conectado con la Circunvalar de la Prosperidad y Ruta 25",
+        "Fuerte base de empleo industrial (PIMSA, Zona Franca, grandes plantas manufactureras y logísticas)",
+        "Precios de tierra accesibles dentro del Área Metropolitana de Barranquilla",
+        "Plan de inversiones de Grupo EPM / Aguas de Malambo para fortalecer redes de acueducto y alcantarillado"
+      ],
+      "riesgos": [
+        "Deficiencias históricas en presión/continuidad de acueducto y cobertura de alcantarillado en sectores periféricos y Caracolí",
+        "Riesgos de inundación por arroyos (ej. Arroyo San Blas) y ciénagas asociadas al río Magdalena",
+        "Restricciones aeronáuticas por cercanía a la base aérea CACOM-3 y aeropuerto",
+        "Conflictos de uso de suelo entre vivienda e industria pesada en bordes de la Vía Oriental"
+      ],
+      "ideal_para": "Inversión industrial/logística liviana y compradores que buscan lote económico dentro del área metropolitana cerca al aeropuerto.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/malambo/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/malambo/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/inmuebles/terrenos-y-lotes/venta/atlantico/malambo/",
+        "properati": "https://www.properati.com.co/s/malambo-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/malambo/malambo-rural/cascaron/lote"
+      }
+    },
+    {
+      "id": "sabanagrande",
+      "nombre": "Sabanagrande",
+      "municipio": "Sabanagrande",
+      "corredor": "Carretera Oriental (Ruta 25)",
+      "lat": 10.7906,
+      "lng": -74.7547,
+      "radio_m": 4000,
+      "precio_m2_min": 45000,
+      "precio_m2_promedio": 135000,
+      "precio_m2_max": 320000,
+      "valorizacion_anual_pct": 9.5,
+      "tiempo_baq_min": 30,
+      "perfil": "Municipio dormitorio tranquilo con auge de lotes campestres y logística oriental",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P.",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe S.A. E.S.P."
+      },
+      "ventajas": [
+        "Conexión directa en doble calzada por la Carretera Oriental (Ruta 25) a 30 minutos de Barranquilla",
+        "Operación de acueducto por Triple A y cobertura de gas natural en el casco urbano",
+        "Oferta creciente de lotes campestres de 500 a 1.000 m² desde ~$50.000/m² ideales para vivienda amplia",
+        "Cercanía al nuevo corredor industrial y portuario fluvial del oriente del Atlántico"
+      ],
+      "riesgos": [
+        "Zonas bajas cercanas al río Magdalena y ciénagas (ej. Ciénaga de Convento) con susceptibilidad a inundación",
+        "Parcelaciones rurales campestres que requieren validar licencia de subdivisión y factibilidad real de agua y alcantarillado",
+        "Infraestructura vial interna sin pavimentar en barrios nuevos y veredas",
+        "Peaje en la Vía Oriental (peaje de Sabanagrande) que impacta presupuesto diario si se viaja a diario a Barranquilla"
+      ],
+      "ideal_para": "Compradores con presupuesto moderado que buscan lote amplio (300-1.000 m²) en el eje oriental con buen acceso vial.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/sabanagrande/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/sabanagrande/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/terrenos-lotes-venta/atlantico/sabanagrande/",
+        "properati": "https://www.properati.com.co/s/sabanagrande-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/sabanagrande/lote"
+      }
+    },
+    {
+      "id": "santo-tomas",
+      "nombre": "Santo Tomás",
+      "municipio": "Santo Tomás",
+      "corredor": "Carretera Oriental (Ruta 25)",
+      "lat": 10.7578,
+      "lng": -74.7544,
+      "radio_m": 4000,
+      "precio_m2_min": 50000,
+      "precio_m2_promedio": 145000,
+      "precio_m2_max": 350000,
+      "valorizacion_anual_pct": 9.8,
+      "tiempo_baq_min": 35,
+      "perfil": "Vivienda residencial/campestre con alta calidad de vida municipal y dinamismo cultural",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P.",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe S.A. E.S.P."
+      },
+      "ventajas": [
+        "Excelente reputación residencial en la banda oriental del Atlántico, con nuevos conjuntos de lotes urbanizados (ej. sector Las Encinas y vías de expansión)",
+        "Servicios de agua potable operados por Triple A y gas natural en el área urbana",
+        "Cercanía inmediata al polo industrial de Palmar de Varela (Bavaria, Ternium), lo que impulsa demanda de vivienda y valorización",
+        "Doble calzada Ruta 25 hasta Barranquilla y ambiente municipal organizado"
+      ],
+      "riesgos": [
+        "Proximidad a la Ciénaga de Santo Tomás: verificar cotas de inundación y rondas hídricas fijadas por la CRA",
+        "Crecimiento acelerado de loteos en suelo rural/suburbano: exigir licencia de parcelación y matrícula inmobiliaria independiente",
+        "Costo de peaje en la Carretera Oriental para quienes conmutan diariamente a Barranquilla",
+        "Cobertura parcial de alcantarillado en zonas de expansión periférica"
+      ],
+      "ideal_para": "Familias que desean salir del caos urbano para construir casa con patio amplio, o trabajadores del corredor industrial oriental.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/santo-tomas/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/santo-tomas/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/inmuebles/terrenos-y-lotes/venta/atlantico/santo-tomas/",
+        "properati": "https://www.properati.com.co/s/santo-tomas-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/atlantico/lote"
+      }
+    },
+    {
+      "id": "palmar-de-varela",
+      "nombre": "Palmar de Varela",
+      "municipio": "Palmar de Varela",
+      "corredor": "Carretera Oriental (Ruta 25) / Variante a Sabanalarga",
+      "lat": 10.7406,
+      "lng": -74.7547,
+      "radio_m": 4000,
+      "precio_m2_min": 35000,
+      "precio_m2_promedio": 115000,
+      "precio_m2_max": 280000,
+      "valorizacion_anual_pct": 10.2,
+      "tiempo_baq_min": 40,
+      "perfil": "Polo agroindustrial e industrial emergente con fuerte valorización de suelo",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P.",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe S.A. E.S.P."
+      },
+      "ventajas": [
+        "Fuerte catalizador de valorización por la llegada de grandes anclas industriales (cervecería Bavaria, siderúrgica Ternium, logística fluvial)",
+        "Cruce vial estratégico entre la Ruta 25 (Oriental) y la variante hacia Sabanalarga/La Cordialidad",
+        "Precios por m² todavía muy bajos comparados con el área metropolitana, con alto margen de crecimiento",
+        "Cobertura de Triple A en el casco urbano y creciente demanda de vivienda para empleados del corredor industrial"
+      ],
+      "riesgos": [
+        "Complejo cenagoso (Ciénagas Luisa y Larga) y cercanía al río Magdalena implican zonas inundables que deben descartarse vía CRA",
+        "Falta de redes de servicios y alcantarillado en lotes rurales alejados de la cabecera",
+        "Especulación de precios alrededor de las plantas industriales sin soporte de norma urbanística (EOT)",
+        "Distancia de ~40 minutos y peaje hacia Barranquilla"
+      ],
+      "ideal_para": "Inversionistas de mediano plazo apostando al boom industrial del oriente, comercio de carretera o vivienda económica con alta proyección.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/palmar-de-varela/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/palmar-de-varela/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/terrenos-y-lotes-venta-atlantico-palmar-de-varela",
+        "properati": "https://www.properati.com.co/s/palmar-de-varela-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/atlantico/lote"
+      }
+    },
+    {
+      "id": "baranoa",
+      "nombre": "Baranoa (La Cordialidad / Pital de Megua)",
+      "municipio": "Baranoa",
+      "corredor": "Carretera La Cordialidad (Centro del Atlántico)",
+      "lat": 10.7942,
+      "lng": -74.9164,
+      "radio_m": 5000,
+      "precio_m2_min": 55000,
+      "precio_m2_promedio": 165000,
+      "precio_m2_max": 420000,
+      "valorizacion_anual_pct": 9.5,
+      "tiempo_baq_min": 35,
+      "perfil": "Cabecera intermedia consolidada, clima fresco y proyectos campestres",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P. (cabecera) / Acueductos comunales en corregimientos como Campeche",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe S.A. E.S.P."
+      },
+      "ventajas": [
+        "Ubicación geográfica central en el Atlántico, con rápido acceso tanto hacia Barranquilla como hacia las playas (Tubará/Juan de Acosta) y Usiacurí",
+        "Comercio local sólido, clínicas (ej. Clínica Reina Catalina), colegios y buena oferta de servicios urbanos",
+        "Alta oferta de lotes urbanos y parcelaciones campestres en sectores como Pital de Megua y vía Baranoa-Polonuevo",
+        "Obras recientes de optimización de acueducto y ausencia de riesgo de desbordamiento del río Magdalena"
+      ],
+      "riesgos": [
+        "Peaje de Baranoa sobre La Cordialidad y tráfico de carga pesada",
+        "Suelos arcillosos y escorrentías en sectores periféricos y corregimientos (revisar drenajes)",
+        "En corregimientos (Pital de Megua, Campeche, Sibarco) es indispensable verificar si el agua depende de acueducto comunal y revisar tradición",
+        "Verificar si el predio tiene uso rural agropecuario restringido antes de comprar para vivienda"
+      ],
+      "ideal_para": "Familias que buscan un municipio consolidado con todos los servicios, lotes campestres accesibles y excelente ubicación central.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/baranoa/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/baranoa/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/inmuebles/terrenos-y-lotes/venta/atlantico/baranoa/",
+        "properati": "https://www.properati.com.co/s/baranoa-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/baranoa/lote"
+      }
+    },
+    {
+      "id": "polonuevo",
+      "nombre": "Polonuevo",
+      "municipio": "Polonuevo",
+      "corredor": "Eje Baranoa - Polonuevo - Santo Tomás",
+      "lat": 10.7764,
+      "lng": -74.8533,
+      "radio_m": 4000,
+      "precio_m2_min": 28000,
+      "precio_m2_promedio": 85000,
+      "precio_m2_max": 220000,
+      "valorizacion_anual_pct": 8.5,
+      "tiempo_baq_min": 40,
+      "perfil": "Tierra asequible para fincas recreativas, parcelaciones campestres y agro",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P. (cabecera urbana) / Pozos o soluciones individuales en zona rural",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe S.A. E.S.P. (cabecera urbana)"
+      },
+      "ventajas": [
+        "Uno de los precios por m² más accesibles a menos de 45 minutos de Barranquilla",
+        "Conectividad transversal entre La Cordialidad (Baranoa) y la Carretera Oriental (Santo Tomás / Sabanagrande)",
+        "Entorno rural tranquilo con gran oferta de lotes de 500 a 5.000 m² para casas de campo y proyectos productivos",
+        "Menor presión fiscal (impuesto predial bajo) para mantener el lote mientras se ahorra para construir"
+      ],
+      "riesgos": [
+        "Menor liquidez de reventa comparada con municipios metropolitanos o costeros",
+        "Falta de alcantarillado y redes de acueducto en zonas rurales parceladas",
+        "Muchos lotes económicos se ofrecen en proindiviso o sin licencia de subdivisión rural (mínimo de UAF en suelo rural)",
+        "Vías terciarias sin pavimentar que se complican en temporada invernal"
+      ],
+      "ideal_para": "Compradores con presupuesto ajustado que buscan empezar con un lote amplio para casa de descanso o inversión paciente a largo plazo.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/polonuevo/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/polonuevo/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/inmuebles/terrenos-y-lotes/venta/atlantico/polonuevo/",
+        "properati": "https://www.properati.com.co/s/polonuevo-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/atlantico/lote"
+      }
+    },
+    {
+      "id": "usiacuri",
+      "nombre": "Usiacurí",
+      "municipio": "Usiacurí",
+      "corredor": "Ruta Turística y Artesanal (Vía Baranoa - Usiacurí)",
+      "lat": 10.7433,
+      "lng": -74.9756,
+      "radio_m": 4000,
+      "precio_m2_min": 40000,
+      "precio_m2_promedio": 130000,
+      "precio_m2_max": 320000,
+      "valorizacion_anual_pct": 9.8,
+      "tiempo_baq_min": 45,
+      "perfil": "Destino ecoturístico, cultural y de retiro en colinas con microclima fresco",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P. / Acueducto Regional Noroccidental",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe S.A. E.S.P. (casco urbano)"
+      },
+      "ventajas": [
+        "Consolidado como uno de los principales atractivos turísticos y culturales del Atlántico (techos pintados, artesanías en palma de iraca, reservas naturales)",
+        "Topografía de colinas con brisa fresca y paisajes verdes, muy atractivo para cabañas, ecoturismo y retiro",
+        "Seguridad tranquila y fuerte apoyo institucional a proyectos de turismo sostenible",
+        "Precios aún razonables frente a la franja costera con alto potencial de renta vacacional"
+      ],
+      "riesgos": [
+        "Topografía muy inclinada: exige estudio geotécnico por riesgo de deslizamientos/remoción en masa y encarece excavación y cimentación",
+        "Áreas de protección ambiental (Reserva Natural Luriza y nacimientos de aguas mineromedicinales) con estrictas restricciones de construcción de la CRA",
+        "Limitaciones de agua potable y vías estrechas en lomas y veredas rurales",
+        "EOT restrictivo en áreas patrimoniales y de conservación paisajística"
+      ],
+      "ideal_para": "Proyectos de cabañas ecoturísticas, segunda vivienda de descanso en clima más fresco e inversionistas en turismo cultural.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/usiacuri/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/usiacuri/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/inmuebles/terrenos-y-lotes/venta/atlantico/usiacuri/",
+        "properati": "https://www.properati.com.co/s/usiacuri-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/atlantico/lote"
+      }
+    },
+    {
+      "id": "sabanalarga",
+      "nombre": "Sabanalarga",
+      "municipio": "Sabanalarga",
+      "corredor": "Carretera La Cordialidad (Sur-Centro del Atlántico)",
+      "lat": 10.6308,
+      "lng": -74.9206,
+      "radio_m": 5500,
+      "precio_m2_min": 35000,
+      "precio_m2_promedio": 115000,
+      "precio_m2_max": 300000,
+      "valorizacion_anual_pct": 8.0,
+      "tiempo_baq_min": 55,
+      "perfil": "Centro subregional comercial, universitario y agropecuario del Atlántico",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P.",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe S.A. E.S.P."
+      },
+      "ventajas": [
+        "Segunda ciudad más importante fuera del área metropolitana, con economía propia (comercio, servicios, educación y agro)",
+        "Cobertura urbana consolidada de Triple A, Air-e y Gases del Caribe",
+        "Precios muy competitivos tanto en lotes urbanos para vivienda/comercio como en tierras extensas productivas sobre La Cordialidad",
+        "Menor dependencia exclusiva de Barranquilla gracias a su dinámica comercial subregional"
+      ],
+      "riesgos": [
+        "Distancia de 50-60 minutos hasta Barranquilla dificulta el desplazamiento diario",
+        "Zonas rurales y corregimientos (ej. Aguada de Pablo, La Peña) cercanos al Embalse del Guájaro con zonas inundables y sin alcantarillado",
+        "Valorización más moderada que en el norte o la Vía al Mar",
+        "Verificar actualización catastral y linderos exactos en predios rurales extensos"
+      ],
+      "ideal_para": "Compradores locales del centro-sur del Atlántico, comercio subregional, fincas productivas o vivienda amplia de bajo costo.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/sabanalarga/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/sabanalarga/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/inmuebles/terrenos-y-lotes/venta/atlantico/sabanalarga/",
+        "properati": "https://www.properati.com.co/s/sabanalarga-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/atlantico/lote"
+      }
+    },
+    {
+      "id": "piojo",
+      "nombre": "Piojó (Hibácharo / Zona Costera y Serranía)",
+      "municipio": "Piojó",
+      "corredor": "Vía al Mar (Sur) / Serranía de Piojó",
+      "lat": 10.7486,
+      "lng": -75.1078,
+      "radio_m": 5500,
+      "precio_m2_min": 25000,
+      "precio_m2_promedio": 95000,
+      "precio_m2_max": 280000,
+      "valorizacion_anual_pct": 8.8,
+      "tiempo_baq_min": 55,
+      "perfil": "Frontera ecoturística y costera de bajo costo con alto potencial a largo plazo",
+      "servicios_operadores": {
+        "agua": "Triple A S.A. E.S.P. / Acueducto Regional del Norte (cobertura limitada en zona rural)",
+        "energia": "Air-e S.A. E.S.P.",
+        "gas": "Gases del Caribe (cabecera) / GLP en zona rural y costera"
+      },
+      "ventajas": [
+        "Precios de entrada más bajos de toda la franja costera y de montaña del Atlántico",
+        "Atractivo natural sobresaliente: Cerro La Vieja, playas vírgenes (Playa Punta Astilleros) y cercanía a Bolívar/Cartagena por Vía al Mar",
+        "Proyectos de mejoramiento del Acueducto Regional del Norte y conectividad costera mejoran la proyección a 5-10 años",
+        "Clima más fresco en las partes altas de la serranía"
+      ],
+      "riesgos": [
+        "ALTO riesgo geotécnico de remoción en masa y deslizamientos en la cabecera y laderas (antecedentes históricos críticos de inestabilidad de suelos)",
+        "Déficit de redes de agua potable, alcantarillado y energía estable en sectores rurales y costeros",
+        "Riesgo elevado de falsa tradición, predios baldíos o problemas de titulación en tierras rurales y cercanas a la playa",
+        "Baja liquidez a corto plazo y mayor distancia a Barranquilla (~55-65 min)"
+      ],
+      "ideal_para": "Inversionistas pacientes de largo plazo, proyectos ecológicos/autosostenibles (energía solar + recolección de agua lluvia) con estudio geotécnico previo.",
+      "portales_busqueda": {
+        "fincaraiz": "https://www.fincaraiz.com.co/venta/lotes/piojo/atlantico",
+        "metrocuadrado": "https://www.metrocuadrado.com/lotes/venta/piojo/",
+        "mercadolibre": "https://listado.mercadolibre.com.co/inmuebles/terrenos-y-lotes/venta/atlantico/piojo/",
+        "properati": "https://www.properati.com.co/s/piojo-atlantico/campo/venta",
+        "ciencuadras": "https://www.ciencuadras.com/venta/atlantico/lote"
+      }
+    }
+  ]
+}
